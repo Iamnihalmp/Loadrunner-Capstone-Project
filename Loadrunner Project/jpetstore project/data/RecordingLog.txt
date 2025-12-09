@@ -1,0 +1,459 @@
+[API Trapper      (250c:2720)] Recording in 64-bit mode: C:\Program Files\Google\Chrome\Application\chrome.exe
+[API Trapper      ( 8a8:29c4)] Recording in 64-bit mode: C:\Program Files\Google\Chrome\Application\chrome.exe
+[API Trapper      (1a3c:17d8)] Recording in 64-bit mode: C:\Program Files\Google\Chrome\Application\chrome.exe
+[Network Analyzer (1a3c: 7d8)] ------------------------------------------------------------------------------------------
+[Network Analyzer (1a3c: 7d8)] Load Network Traffic Analyzers:
+[Network Analyzer (1a3c: 7d8)]     Analyzer Module: WPLUS (value=)
+[Network Analyzer (1a3c: 7d8)]     Analyzer Module: WebBase (value=GetHttpProtocolAnalyzer:api_http_filter_x64.dll)
+[Network Analyzer (1a3c: 7d8)]     + Network Analyzer: api_http_filter_x64.dll @ GetHttpProtocolAnalyzer Loaded!
+[Network Analyzer (1a3c: 7d8)]     + Interception Auditors: WinInetWplusInterceptionAudit:api_http_filter_x64.dll
+[Network Analyzer (1a3c: 7d8)]     Analyzer Module: QTWeb (value=GetWebSocketProtocolAnalyzer:WebSocketAnalyzer_x64.dll)
+[Network Analyzer (1a3c: 7d8)]     + Network Analyzer: WebSocketAnalyzer_x64.dll @ GetWebSocketProtocolAnalyzer Loaded!
+[Network Analyzer (1a3c: 7d8)]     Analyzer Module: local_server (value=)
+[Network Analyzer (1a3c: 7d8)] ------------------------------------------------------------------------------------------
+[Network Analyzer (1a3c:1330)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 78.46.109.21:443   (Service=)  (Sid=  1)  PROXIED!
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.251.223.227:443   (Service=)  (Sid=  2)  PROXIED!
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 172.217.194.84:443   (Service=)  (Sid=  3)  PROXIED!
+[Network Analyzer (1a3c: 614)]   (Sid:  1) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.2, ciphers:ECDHE-RSA-AES128-GCM-SHA256)
+[Network Analyzer (1a3c: 614)]   (Sid:  1) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Network Analyzer (1a3c:2cd8)]   (Sid:  2) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Net An. Error    (1a3c:2cd8)] SSLAccept(ssl_id = 1513640396064 = 000001606BFF8520) Failed, ctx = 000001606C111860, err = "error", err code = 1, err msg= "error:00000001:lib(0)::reason(1)
+error:0A000416:SSL routines::sslv3 alert certificate unknown
+" 
+[Net An. Error    (1a3c:2cd8)]   (Sid:  2) Negotiate Client -> Proxy SSL Handshake Failed!!!
+[Web Request      (1a3c:1330)] "GET /"   
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Client -> Server @ : 665 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:2238)]   (Sid:  3) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Net An. Error    (1a3c:2238)] SSLAccept(ssl_id = 1513641438384 = 000001606C0F6CB0) Failed, ctx = 000001606C111860, err = "error", err code = 1, err msg= "error:00000001:lib(0)::reason(1)
+error:0A000416:SSL routines::sslv3 alert certificate unknown
+" 
+[Net An. Error    (1a3c:2238)]   (Sid:  3) Negotiate Client -> Proxy SSL Handshake Failed!!!
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 1452 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /css/jpetstore.css"   
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Client -> Server @ : 559 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 97 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 2075 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /favicon.ico"   
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Client -> Server @ : 599 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  2) Connection Terminated (by Client)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 995 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  3) Connection Terminated (by Client)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 172.217.194.84:443   (Service=)  (Sid=  4)  PROXIED!
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.250.67.35:443   (Service=)  (Sid=  5)  PROXIED!
+[Network Analyzer (1a3c:1c1c)]   (Sid:  4) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Net An. Error    (1a3c:1c1c)] SSLAccept(ssl_id = 1513641438384 = 000001606C0F6CB0) Failed, ctx = 000001606C111860, err = "error", err code = 1, err msg= "error:00000001:lib(0)::reason(1)
+error:0A000416:SSL routines::sslv3 alert certificate unknown
+" 
+[Net An. Error    (1a3c:1c1c)]   (Sid:  4) Negotiate Client -> Proxy SSL Handshake Failed!!!
+[API Trapper      (1e98:1b28)] Recording in 64-bit mode: C:\Program Files\Google\Chrome\Application\chrome.exe
+[Network Analyzer (1a3c:27e0)]   (Sid:  5) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Network Analyzer (1a3c:1330)]   (Sid:  4) Connection Terminated (by Client)
+[Network Analyzer (1a3c:27e0)]   (Sid:  5) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 8.8.8.8:443   (Service=)  (Sid=  6)  PROXIED!
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 8.8.4.4:443   (Service=)  (Sid=  7)  PROXIED!
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 8.8.8.8:443   (Service=)  (Sid=  8)  PROXIED!
+[Network Analyzer (1a3c:1330)]   (Sid:  5) Client -> Server @ : 753 bytes (SSL)(Service=HTTP)
+[Web Request      (1a3c:1330)] "POST /service/update2/json?cup2key=13:MKcHS-1oEexmFg6UqQWohUgfntd-zpfFTVoBiIqYOmU&cup2hreq=81ecf077de06655a967197fd316a9082c50a7f88999469540cbd61bcf17f9abf"   
+[Network Analyzer (1a3c:1330)]   (Sid:  5) Client -> Server @ : 1396 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:2e78)]   (Sid:  6) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Network Analyzer (1a3c:2e78)]   (Sid:  6) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Network Analyzer (1a3c: 864)]   (Sid:  7) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Network Analyzer (1a3c: 864)]   (Sid:  7) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Network Analyzer (1a3c: da0)]   (Sid:  8) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Network Analyzer (1a3c: da0)]   (Sid:  8) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABA3d3dwdnc3RhdGljA2NvbQAAAQABAAApEAAAAAAAAFQADABQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid:  6) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABA3d3dwdnc3RhdGljA2NvbQAAAQABAAApEAAAAAAAAFQADABQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid:  7) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABA3d3dwdnc3RhdGljA2NvbQAAAQABAAApEAAAAAAAAFQADABQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid:  8) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  5) Server -> Client : 1045 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  5) Server -> Client : 331 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  5) Server -> Client : 5 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  7) Server -> Client : 937 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  8) Server -> Client : 937 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  6) Server -> Client : 935 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 8.8.4.4:443   (Service=)  (Sid=  9)  PROXIED!
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABCGFjY291bnRzBmdvb2dsZQNjb20AAAEAAQAAKRAAAAAAAABQAAwATAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid:  7) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  7) Server -> Client : 937 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABCGFjY291bnRzBmdvb2dsZQNjb20AAEEAAQAAKRAAAAAAAABQAAwATAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid:  7) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c: be4)]   (Sid:  9) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Network Analyzer (1a3c: be4)]   (Sid:  9) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Network Analyzer (1a3c:1330)]   (Sid:  7) Connection Terminated (by Client)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.251.10.84:443   (Service=)  (Sid= 10)  PROXIED!
+[Network Analyzer (1a3c:25c8)]   (Sid: 10) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Net An. Error    (1a3c:25c8)] SSLAccept(ssl_id = 1513641571520 = 000001606C1174C0) Failed, ctx = 000001606C111860, err = "error", err code = 1, err msg= "error:00000001:lib(0)::reason(1)
+error:0A000416:SSL routines::sslv3 alert certificate unknown
+" 
+[Net An. Error    (1a3c:25c8)]   (Sid: 10) Negotiate Client -> Proxy SSL Handshake Failed!!!
+[Network Analyzer (1a3c:1330)]   (Sid: 10) Connection Terminated (by Client)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 8.8.4.4:443   (Service=)  (Sid= 11)  PROXIED!
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABFG9wdGltaXphdGlvbmd1aWRlLXBhCmdvb2dsZWFwaXMDY29tAAABAAEAACkQAAAAAAAAQAAMADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid:  9) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1d40)]   (Sid: 11) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Network Analyzer (1a3c:1d40)]   (Sid: 11) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABFG9wdGltaXphdGlvbmd1aWRlLXBhCmdvb2dsZWFwaXMDY29tAABBAAEAACkQAAAAAAAAQAAMADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid: 11) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  9) Server -> Client : 937 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 11) Connection Terminated (by Client)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.251.223.10:443   (Service=)  (Sid= 12)  PROXIED!
+[Network Analyzer (1a3c: 910)]   (Sid: 12) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Network Analyzer (1a3c: 910)]   (Sid: 12) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[User action                 ] StartTransactionEvent verify title [Web Request      (1a3c:1330)] "POST /v1:GetModels?key=AIzaSyBOti4mM-6x9WDnZIjIeyEU21OpBXqWBgw"   
+[Network Analyzer (1a3c:1330)]   (Sid: 12) Client -> Server @ : 1082 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 12) Server -> Client : 646 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 12) Server -> Client : 5 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.251.10.84:443   (Service=)  (Sid= 13)  PROXIED!
+[Network Analyzer (1a3c:2c38)]   (Sid: 13) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Net An. Error    (1a3c:2c38)] SSLAccept(ssl_id = 1513645362608 = 000001606C4B4DB0) Failed, ctx = 000001606C111860, err = "error", err code = 1, err msg= "error:00000001:lib(0)::reason(1)
+error:0A000416:SSL routines::sslv3 alert certificate unknown
+" 
+[Net An. Error    (1a3c:2c38)]   (Sid: 13) Negotiate Client -> Proxy SSL Handshake Failed!!!
+[Network Analyzer (1a3c:1330)]   (Sid: 13) Connection Terminated (by Client)
+[WebMultiInProcNotify_x64:  (250c:25fc)] Insert Text Check: "Welcome to JPetStore 6
+"
+[User action                 ] EndTransactionEvent verify title [API Trapper      (1110:263c)] Recording in 64-bit mode: C:\Program Files\Google\Chrome\Application\chrome.exe
+[API Trapper      (1a64:2350)] Recording in 64-bit mode: C:\Program Files\Google\Chrome\Application\chrome.exe
+[User action                 ] StartTransactionEvent enter the store [Web Request      (1a3c:1330)] "GET /actions/Catalog.action"   
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Client -> Server @ : 735 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 97 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 1471 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /images/logo-topbar.svg"   
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Client -> Server @ : 685 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 8.8.8.8:443   (Service=)  (Sid= 14)  PROXIED!
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABCHBldHN0b3JlCG9jdG9wZXJmA2NvbQAAAQABAAApEAAAAAAAAE4ADABKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid:  8) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 8.8.8.8:443   (Service=)  (Sid= 15)  PROXIED!
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 8.8.8.8:443   (Service=)  (Sid= 16)  PROXIED!
+[Network Analyzer (1a3c:1330)]   (Sid:  8) Server -> Client : 937 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:27b4)]   (Sid: 14) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABCHBldHN0b3JlCG9jdG9wZXJmA2NvbQAAQQABAAApEAAAAAAAAE4ADABKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid:  8) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:27b4)]   (Sid: 14) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Network Analyzer (1a3c:1330)]   (Sid:  8) Connection Terminated (by Client)
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABEGNvbnRlbnQtYXV0b2ZpbGwKZ29vZ2xlYXBpcwNjb20AAAEAAQAAKRAAAAAAAABEAAwAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid: 14) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c:1330)]   (Sid: 14) Server -> Client : 937 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c: 580)]   (Sid: 15) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Network Analyzer (1a3c:1570)]   (Sid: 16) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 97 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 109 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 78.46.109.21:443   (Service=)  (Sid= 17)  PROXIED!
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 78.46.109.21:443   (Service=)  (Sid= 18)  PROXIED!
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 78.46.109.21:443   (Service=)  (Sid= 19)  PROXIED!
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c:1670)]   (Sid: 17) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.2, ciphers:ECDHE-RSA-AES128-GCM-SHA256)
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 78.46.109.21:443   (Service=)  (Sid= 20)  PROXIED!
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 78.46.109.21:443   (Service=)  (Sid= 21)  PROXIED!
+[Network Analyzer (1a3c: 580)]   (Sid: 15) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Network Analyzer (1a3c:1570)]   (Sid: 16) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABEGNvbnRlbnQtYXV0b2ZpbGwKZ29vZ2xlYXBpcwNjb20AAEEAAQAAKRAAAAAAAABEAAwAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid: 14) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1670)]   (Sid: 17) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Web Request      (1a3c:1330)] "GET /images/reptiles_icon.gif"   
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Client -> Server @ : 687 bytes (SSL)(Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /images/splash.gif"   
+[Network Analyzer (1a3c:1330)]   (Sid: 17) Client -> Server @ : 680 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 14) Server -> Client : 936 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.251.220.106:443   (Service=)  (Sid= 22)  PROXIED!
+[Network Analyzer (1a3c:1fc4)]   (Sid: 18) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.2, ciphers:ECDHE-RSA-AES128-GCM-SHA256)
+[Network Analyzer (1a3c:1fc4)]   (Sid: 18) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Network Analyzer (1a3c:1330)]   (Sid: 17) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 17) Server -> Client : 97 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /images/fish_icon.gif"   
+[Network Analyzer (1a3c:1330)]   (Sid: 18) Client -> Server @ : 683 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 17) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 17) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 963 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /images/birds_icon.gif"   
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Client -> Server @ : 684 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 18) Server -> Client : 733 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /images/sm_birds.gif"   
+[Network Analyzer (1a3c:1330)]   (Sid: 18) Client -> Server @ : 682 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 765 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /images/sm_cats.gif"   
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Client -> Server @ : 681 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1a04)]   (Sid: 19) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.2, ciphers:ECDHE-RSA-AES128-GCM-SHA256)
+[Network Analyzer (1a3c:1a04)]   (Sid: 19) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Network Analyzer (1a3c:1330)]   (Sid: 18) Server -> Client : 545 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /images/cats_icon.gif"   
+[Network Analyzer (1a3c:1330)]   (Sid: 19) Client -> Server @ : 683 bytes (SSL)(Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /images/dogs_icon.gif"   
+[Network Analyzer (1a3c:1330)]   (Sid: 18) Client -> Server @ : 683 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 17) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 583 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 17) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 19) Server -> Client : 702 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 17) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 18) Server -> Client : 762 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 17) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 17) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 17) Server -> Client : 3530 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.251.10.84:443   (Service=)  (Sid= 23)  PROXIED!
+[Web Request      (1a3c:1330)] "GET /images/cart.gif"   
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Client -> Server @ : 678 bytes (SSL)(Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /images/separator.gif"   
+[Network Analyzer (1a3c:1330)]   (Sid: 19) Client -> Server @ : 683 bytes (SSL)(Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /images/sm_fish.gif"   
+[Network Analyzer (1a3c:1330)]   (Sid: 18) Client -> Server @ : 681 bytes (SSL)(Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /images/sm_dogs.gif"   
+[Network Analyzer (1a3c:1330)]   (Sid: 17) Client -> Server @ : 681 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:2f9c)]   (Sid: 20) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.2, ciphers:ECDHE-RSA-AES128-GCM-SHA256)
+[Network Analyzer (1a3c:2f9c)]   (Sid: 20) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Network Analyzer (1a3c:1330)]   (Sid: 19) Server -> Client : 338 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /images/sm_reptiles.gif"   
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Client -> Server @ : 685 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 17) Server -> Client : 600 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Server -> Client : 1956 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 18) Server -> Client : 565 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 692 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c: 5a4)]   (Sid: 21) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.2, ciphers:ECDHE-RSA-AES128-GCM-SHA256)
+[Network Analyzer (1a3c: 5a4)]   (Sid: 21) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Network Analyzer (1a3c: 7a8)]   (Sid: 22) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Net An. Error    (1a3c: 7a8)] SSLAccept(ssl_id = 1513646304656 = 000001606C59AD90) Failed, ctx = 000001606C111860, err = "error", err code = 1, err msg= "error:00000001:lib(0)::reason(1)
+error:0A000416:SSL routines::sslv3 alert certificate unknown
+" 
+[Net An. Error    (1a3c: 7a8)]   (Sid: 22) Negotiate Client -> Proxy SSL Handshake Failed!!!
+[Network Analyzer (1a3c: 95c)]   (Sid: 23) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Net An. Error    (1a3c: 95c)] SSLAccept(ssl_id = 1513646326976 = 000001606C5A04C0) Failed, ctx = 000001606C111860, err = "error", err code = 1, err msg= "error:00000001:lib(0)::reason(1)
+error:0A000416:SSL routines::sslv3 alert certificate unknown
+" 
+[Net An. Error    (1a3c: 95c)]   (Sid: 23) Negotiate Client -> Proxy SSL Handshake Failed!!!
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.251.220.106:443   (Service=)  (Sid= 24)  PROXIED!
+[Network Analyzer (1a3c:2c4c)]   (Sid: 24) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Net An. Error    (1a3c:2c4c)] SSLAccept(ssl_id = 1513646312096 = 000001606C59CAA0) Failed, ctx = 000001606C111860, err = "error", err code = 1, err msg= "error:00000001:lib(0)::reason(1)
+error:0A000416:SSL routines::sslv3 alert certificate unknown
+" 
+[Net An. Error    (1a3c:2c4c)]   (Sid: 24) Negotiate Client -> Proxy SSL Handshake Failed!!!
+[Network Analyzer (1a3c:1330)]   (Sid: 22) Connection Terminated (by Client)
+[Network Analyzer (1a3c:1330)]   (Sid: 23) Connection Terminated (by Client)
+[Network Analyzer (1a3c:1330)]   (Sid: 24) Connection Terminated (by Client)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.251.220.106:443   (Service=)  (Sid= 25)  PROXIED!
+[Network Analyzer (1a3c:208c)]   (Sid: 25) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Net An. Error    (1a3c:208c)] SSLAccept(ssl_id = 1513646312096 = 000001606C59CAA0) Failed, ctx = 000001606C111860, err = "error", err code = 1, err msg= "error:00000001:lib(0)::reason(1)
+error:0A000416:SSL routines::sslv3 alert certificate unknown
+" 
+[Net An. Error    (1a3c:208c)]   (Sid: 25) Negotiate Client -> Proxy SSL Handshake Failed!!!
+[User action                 ] EndTransactionEvent enter the store [Network Analyzer (1a3c:1330)]   (Sid: 25) Connection Terminated (by Client)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.251.220.106:443   (Service=)  (Sid= 26)  PROXIED!
+[Network Analyzer (1a3c: 4f0)]   (Sid: 26) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Net An. Error    (1a3c: 4f0)] SSLAccept(ssl_id = 1513646274896 = 000001606C593950) Failed, ctx = 000001606C111860, err = "error", err code = 1, err msg= "error:00000001:lib(0)::reason(1)
+error:0A000416:SSL routines::sslv3 alert certificate unknown
+" 
+[Net An. Error    (1a3c: 4f0)]   (Sid: 26) Negotiate Client -> Proxy SSL Handshake Failed!!!
+[Network Analyzer (1a3c:1330)]   (Sid: 26) Connection Terminated (by Client)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.251.220.106:443   (Service=)  (Sid= 27)  PROXIED!
+[Network Analyzer (1a3c:21a8)]   (Sid: 27) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Net An. Error    (1a3c:21a8)] SSLAccept(ssl_id = 1513646319536 = 000001606C59E7B0) Failed, ctx = 000001606C111860, err = "error", err code = 1, err msg= "error:00000001:lib(0)::reason(1)
+error:0A000416:SSL routines::sslv3 alert certificate unknown
+" 
+[Net An. Error    (1a3c:21a8)]   (Sid: 27) Negotiate Client -> Proxy SSL Handshake Failed!!!
+[Network Analyzer (1a3c:1330)]   (Sid: 27) Connection Terminated (by Client)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 8.8.8.8:443   (Service=)  (Sid= 28)  PROXIED!
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABDmNsaWVudHNlcnZpY2VzCmdvb2dsZWFwaXMDY29tAAABAAEAACkQAAAAAAAARgAMAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid:  6) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  6) Server -> Client : 937 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABDmNsaWVudHNlcnZpY2VzCmdvb2dsZWFwaXMDY29tAABBAAEAACkQAAAAAAAARgAMAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid:  6) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid:  6) Connection Terminated (by Client)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c:273c)]   (Sid: 28) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.251.220.99:443   (Service=)  (Sid= 29)  PROXIED!
+[Network Analyzer (1a3c:273c)]   (Sid: 28) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 8.8.8.8:443   (Service=)  (Sid= 30)  PROXIED!
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABBnVwZGF0ZQpnb29nbGVhcGlzA2NvbQAAAQABAAApEAAAAAAAAE4ADABKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid: 28) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:2708)]   (Sid: 29) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Network Analyzer (1a3c:1330)]   (Sid: 28) Server -> Client : 937 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABBnVwZGF0ZQpnb29nbGVhcGlzA2NvbQAAQQABAAApEAAAAAAAAE4ADABKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid: 28) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:2708)]   (Sid: 29) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Network Analyzer (1a3c:1330)]   (Sid: 28) Connection Terminated (by Client)
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Client -> Server @ : 580 bytes (SSL)(Service=HTTP)
+[Web Request      (1a3c:1330)] "POST /uma/v2"   
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Client -> Server @ : 2017 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c: 6f0)]   (Sid: 30) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.250.207.67:443   (Service=)  (Sid= 31)  PROXIED!
+[Network Analyzer (1a3c: 6f0)]   (Sid: 30) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Network Analyzer (1a3c: 834)]   (Sid: 31) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Network Analyzer (1a3c: 834)]   (Sid: 31) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Network Analyzer (1a3c:1330)]   (Sid: 31) Client -> Server @ : 1266 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Server -> Client : 944 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "POST /service/update2/json?cup2key=13:v1SP70fDCopOu1dgZtuqknSVLd_ELBRyBJNLzxswfjc&cup2hreq=c5c938baebbe9832a3c1b3d6813a7f86b926071f442fae77803785c6324cea58"   
+[Network Analyzer (1a3c:1330)]   (Sid: 31) Client -> Server @ : 6716 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Server -> Client : 5 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 31) Server -> Client : 1041 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 31) Server -> Client : 1006 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 31) Server -> Client : 5 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "POST /uma/v2"
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Client -> Server @ : 589 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Client -> Server @ : 16384 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Client -> Server @ : 9753 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Server -> Client : 854 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Server -> Client : 5 bytes (SSL) (Service=HTTP)
+[User action                 ] StartTransactionEvent select type [Network Analyzer (1a3c:1330)]   (Sid: 29) Client -> Server @ : 588 bytes (SSL)(Service=HTTP)
+[Web Request      (1a3c:1330)] "POST /uma/v2"   
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Client -> Server @ : 2403 bytes (SSL)(Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /actions/Catalog.action;jsessionid=CFFD3CA7B7F6A08CEFCF64434DD36EDC?viewCategory=&categoryId=FISH"   
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Client -> Server @ : 884 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Server -> Client : 739 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Server -> Client : 5 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 3928 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.251.220.106:443   (Service=)  (Sid= 32)  PROXIED!
+[Network Analyzer (1a3c:12e8)]   (Sid: 32) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Net An. Error    (1a3c:12e8)] SSLAccept(ssl_id = 1513646386496 = 000001606C5AED40) Failed, ctx = 000001606C111860, err = "error", err code = 1, err msg= "error:00000001:lib(0)::reason(1)
+error:0A000416:SSL routines::sslv3 alert certificate unknown
+" 
+[Net An. Error    (1a3c:12e8)]   (Sid: 32) Negotiate Client -> Proxy SSL Handshake Failed!!!
+[Network Analyzer (1a3c:1330)]   (Sid: 32) Connection Terminated (by Client)
+[Web Request      (1a3c:1330)] "POST /uma/v2"
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Client -> Server @ : 589 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Client -> Server @ : 11705 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Server -> Client : 881 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Server -> Client : 5 bytes (SSL) (Service=HTTP)
+[User action                 ] EndTransactionEvent select type [Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.251.220.106:443   (Service=)  (Sid= 33)  PROXIED!
+[Network Analyzer (1a3c: 6a0)]   (Sid: 33) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Net An. Error    (1a3c: 6a0)] SSLAccept(ssl_id = 1513646356736 = 000001606C5A7900) Failed, ctx = 000001606C111860, err = "error", err code = 1, err msg= "error:00000001:lib(0)::reason(1)
+error:0A000416:SSL routines::sslv3 alert certificate unknown
+" 
+[Net An. Error    (1a3c: 6a0)]   (Sid: 33) Negotiate Client -> Proxy SSL Handshake Failed!!!
+[Network Analyzer (1a3c:1330)]   (Sid: 21) Connection Terminated (by Server)
+[Network Analyzer (1a3c:1330)]   (Sid: 33) Connection Terminated (by Client)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.251.10.84:443   (Service=)  (Sid= 34)  PROXIED!
+[Network Analyzer (1a3c:2674)]   (Sid: 34) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Net An. Error    (1a3c:2674)] SSLAccept(ssl_id = 1513646341856 = 000001606C5A3EE0) Failed, ctx = 000001606C111860, err = "error", err code = 1, err msg= "error:00000001:lib(0)::reason(1)
+error:0A000416:SSL routines::sslv3 alert certificate unknown
+" 
+[Net An. Error    (1a3c:2674)]   (Sid: 34) Negotiate Client -> Proxy SSL Handshake Failed!!!
+[Network Analyzer (1a3c:1330)]   (Sid: 34) Connection Terminated (by Client)
+[Network Analyzer (1a3c:1330)]   (Sid: 19) Connection Terminated (by Server)
+[Network Analyzer (1a3c:1330)]   (Sid: 17) Connection Terminated (by Server)
+[Network Analyzer (1a3c:1330)]   (Sid: 18) Connection Terminated (by Server)
+[Network Analyzer (1a3c:1330)]   (Sid:  1) Connection Terminated (by Server)
+[User action                 ] StartTransactionEvent select prod [Network Analyzer (1a3c:1330)]   (Sid: 15) Connection Terminated (by Client)
+[Network Analyzer (1a3c:1330)]   (Sid: 16) Connection Terminated (by Client)
+[Web Request      (1a3c:1330)] "GET /actions/Catalog.action?viewProduct=&productId=FI-SW-01"   
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Client -> Server @ : 916 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 10 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 8.8.8.8:443   (Service=)  (Sid= 35)  PROXIED!
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABEGNvbnRlbnQtYXV0b2ZpbGwKZ29vZ2xlYXBpcwNjb20AAAEAAQAAKRAAAAAAAABEAAwAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid: 14) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 14) Server -> Client : 936 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABEGNvbnRlbnQtYXV0b2ZpbGwKZ29vZ2xlYXBpcwNjb20AAEEAAQAAKRAAAAAAAABEAAwAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid: 14) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 14) Connection Terminated (by Client)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 142.250.67.42:443   (Service=)  (Sid= 36)  PROXIED!
+[Network Analyzer (1a3c:2908)]   (Sid: 35) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Network Analyzer (1a3c:2908)]   (Sid: 35) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[API Trapper      ( fd8:1178)] Recording in 64-bit mode: C:\Program Files\Google\Chrome\Application\chrome.exe
+[Network Analyzer (1a3c:10e4)]   (Sid: 36) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Network Analyzer (1a3c:10e4)]   (Sid: 36) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Web Request      (1a3c:1330)] "GET /v1/pages/ChRDaHJvbWUvMTEzLjAuNTY3Mi45MxIQCd-HvMqPGywPEgUNAo_7aA==?alt=proto"   
+[Network Analyzer (1a3c:1330)]   (Sid: 36) Client -> Server @ : 523 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 36) Server -> Client : 483 bytes (SSL) (Service=HTTP)
+[User action                 ] EndTransactionEvent select prod [User action                 ] StartTransactionEvent select item [Web Request      (1a3c:1330)] "GET /actions/Catalog.action?viewItem=&itemId=EST-1"   
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Client -> Server @ : 865 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 3804 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /images/fish1.gif"   
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Client -> Server @ : 702 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 97 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 551 bytes (SSL) (Service=HTTP)
+[User action                 ] EndTransactionEvent select item [Network Analyzer (1a3c:1330)]   (Sid:  9) Connection Terminated (by Server)
+[Network Analyzer (1a3c:1330)]   (Sid:  5) Connection Terminated (by Server)
+[User action                 ] StartTransactionEvent add to cart [Web Request      (1a3c:1330)] "GET /actions/Cart.action?addItemToCart=&workingItemId=EST-1"   
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Client -> Server @ : 865 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 97 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 470 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c:1330)]   (Sid: 35) Connection Terminated (by Client)
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 8.8.8.8:443   (Service=)  (Sid= 37)  PROXIED!
+[Network Analyzer (1a3c: 7d8)] Address lookup for 31cb147f963253c = 172.19.37.203
+[Network Analyzer (1a3c: 7d8)] Request Connection: Remote Server @ 8.8.8.8:443   (Service=)  (Sid= 38)  PROXIED!
+[Network Analyzer (1a3c:2628)]   (Sid: 37) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Network Analyzer (1a3c:2628)]   (Sid: 37) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Web Request      (1a3c:1330)] "GET /dns-query?dns=AAABAAABAAAAAAABEGNvbnRlbnQtYXV0b2ZpbGwKZ29vZ2xlYXBpcwNjb20AAAEAAQAAKRAAAAAAAABEAAwAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"   
+[Network Analyzer (1a3c:1330)]   (Sid: 37) Client -> Server @ : 345 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 37) Connection Terminated (by Client)
+[Network Analyzer (1a3c:2f00)]   (Sid: 38) Negotiate Proxy -> Server SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_256_GCM_SHA384)
+[Web Request      (1a3c:1330)] "GET /v1/pages/ChRDaHJvbWUvMTEzLjAuNTY3Mi45MxIQCd-HvMqPGywPEgUNAo_7aBIQCSNn7-Mac_J4EgUNcrvW3w==?alt=proto"   
+[Network Analyzer (1a3c:1330)]   (Sid: 36) Client -> Server @ : 547 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:2f00)]   (Sid: 38) Negotiate Client -> Proxy SSL Handshake (ssl:TLSv1.3, ciphers:TLS_AES_128_GCM_SHA256)
+[Network Analyzer (1a3c:1330)]   (Sid: 36) Server -> Client : 499 bytes (SSL) (Service=HTTP)
+[User action                 ] EndTransactionEvent add to cart [User action                 ] StartTransactionEvent checkout [Web Request      (1a3c:1330)] "GET /actions/Order.action?newOrderForm="   
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Client -> Server @ : 854 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 97 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 29 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /v1/pages/ChRDaHJvbWUvMTEzLjAuNTY3Mi45MxIQCd-HvMqPGywPEgUNAo_7aBIXCTwYvFQlQx3wEgUN541ADhIFDc5BTHo=?alt=proto"   
+[Network Analyzer (1a3c:1330)]   (Sid: 36) Client -> Server @ : 555 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 36) Server -> Client : 544 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 12) Connection Terminated (by Server)
+[User action                 ] EndTransactionEvent checkout [User action                 ] StartTransactionEvent login [Network Analyzer (1a3c:1330)]   (Sid: 31) Connection Terminated (by Server)
+[Network Analyzer (1a3c:1330)]   (Sid: 29) Connection Terminated (by Server)
+[Network Analyzer (1a3c:1330)]   (Sid: 38) Connection Terminated (by Client)
+[Web Request      (1a3c:1330)] "POST /actions/Account.action"   
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Client -> Server @ : 1200 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 230 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /actions/Catalog.action"   
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Client -> Server @ : 848 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 97 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 950 bytes (SSL) (Service=HTTP)
+[User action                 ] EndTransactionEvent login [Network Analyzer (1a3c:1330)]   (Sid: 30) Connection Terminated (by Server)
+[User action                 ] StartTransactionEvent sign out [Web Request      (1a3c:1330)] "GET /actions/Account.action?signoff="   
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Client -> Server @ : 819 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 230 bytes (SSL) (Service=HTTP)
+[Web Request      (1a3c:1330)] "GET /actions/Catalog.action"   
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Client -> Server @ : 810 bytes (SSL)(Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 4096 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 97 bytes (SSL) (Service=HTTP)
+[Network Analyzer (1a3c:1330)]   (Sid: 20) Server -> Client : 855 bytes (SSL) (Service=HTTP)
+[User action                 ] EndTransactionEvent sign out 

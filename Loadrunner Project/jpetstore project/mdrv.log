@@ -1,0 +1,2421 @@
+Virtual User Script started at: 09-12-2025 14:32:08
+Starting action vuser_init.
+Web Turbo Replay of LoadRunner 2023.0.0 for Windows 10; build 506 (Mar 08 2023 13:11:40)  	[MsgId: MMSG-26983]
+Run mode: HTML  	[MsgId: MMSG-26993]
+Replay user agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36  	[MsgId: MMSG-26988]
+Runtime Settings file: "C:\Users\Administrator\Desktop\Loadrunner files\Loadrunner Project\jpetstore project\\default.cfg"  	[MsgId: MMSG-27141]
+vuser_init.c(12): web_set_sockets_option started  	[MsgId: MMSG-26355]
+vuser_init.c(12): web_set_sockets_option was successful  	[MsgId: MMSG-26392]
+vuser_init.c(16): web_add_header("Accept-Language") started  	[MsgId: MMSG-26355]
+vuser_init.c(16): web_add_header("Accept-Language") was successful  	[MsgId: MMSG-26392]
+vuser_init.c(19): web_url("petstore.octoperf.com") started  	[MsgId: MMSG-26355]
+vuser_init.c(19): The request to server https://petstore.octoperf.com/" is done with headers:
+vuser_init.c(19):     :method = GET
+vuser_init.c(19):     :scheme = https
+vuser_init.c(19):     :path = /
+vuser_init.c(19):     :authority = petstore.octoperf.com
+vuser_init.c(19):     Accept-Language = en-GB,en;q=0.9
+vuser_init.c(19):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+vuser_init.c(19):     ko) Chrome/113.0.0.0 Safari/537.36
+vuser_init.c(19):     Accept-Encoding = gzip, deflate, br
+vuser_init.c(19):     Accept = */*
+vuser_init.c(19): t=1029ms: 284-byte response headers for "https://petstore.octoperf.com/" (RelFrameId=1, Internal ID=1)
+vuser_init.c(19):     HTTP/2.0 200\r\n
+vuser_init.c(19):     Status: 200\r\n
+vuser_init.c(19):     date: Tue, 09 Dec 2025 09:02:10 GMT\r\n
+vuser_init.c(19):     content-type: text/html\r\n
+vuser_init.c(19):     content-length: 1156\r\n
+vuser_init.c(19):     accept-ranges: bytes\r\n
+vuser_init.c(19):     etag: W/"1156-1670877034000"\r\n
+vuser_init.c(19):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+vuser_init.c(19):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+vuser_init.c(19):     \r\n
+vuser_init.c(19): t=1037ms: 1156-byte response body for "https://petstore.octoperf.com/" (RelFrameId=1, Internal ID=1)
+vuser_init.c(19):     <!--\n
+vuser_init.c(19):     \n
+vuser_init.c(19):            Copyright 2010-2022 the original author or authors.\n
+vuser_init.c(19):     \n
+vuser_init.c(19):            Licensed under the Apache License, Version 2.0 (the "License");\n
+vuser_init.c(19):            you may not use this file except in compliance with the License.\n
+vuser_init.c(19):            You may obtain a copy of the License at\n
+vuser_init.c(19):     \n
+vuser_init.c(19):               https://www.apache.org/licenses/LICENSE-2.0\n
+vuser_init.c(19):     \n
+vuser_init.c(19):            Unless required by applicable law or agreed to in writing, software\n
+vuser_init.c(19):            distributed under the License is distributed on an "AS IS" BASIS,\n
+vuser_init.c(19):            WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n
+vuser_init.c(19):            See the License for the specific language governing permissions and\n
+vuser_init.c(19):            limitations under the License.\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     -->\n
+vuser_init.c(19):     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"\n
+vuser_init.c(19):         "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     <html xmlns="http://www.w3.org/1999/xhtml">\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     <head>\n
+vuser_init.c(19):       <title>JPetStore Demo</title>\n
+vuser_init.c(19):       <link rel="StyleSheet" href="css/jpetstore.css" type="text/css" media="screen"/>\n
+vuser_init.c(19):     </head>\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     <body>\n
+vuser_init.c(19):     <div id="Content">\n
+vuser_init.c(19):       <h2>Welcome to JPetStore 6</h2>\n
+vuser_init.c(19):     \n
+vuser_init.c(19):       <p><a href="actions/Catalog.action">Enter the Store</a></p>\n
+vuser_init.c(19):     \n
+vuser_init.c(19):       <p><sub>Copyright www.mybatis.org </sub></p>\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     </div>\n
+vuser_init.c(19):     </body>\n
+vuser_init.c(19):     </html>\n
+vuser_init.c(19): Found resource "https://petstore.octoperf.com/css/jpetstore.css" in HTML "https://petstore.octoperf.com/"  	[MsgId: MMSG-26659]
+vuser_init.c(19): The request to server https://petstore.octoperf.com/css/jpetstore.css" is done with headers:
+vuser_init.c(19):     :method = GET
+vuser_init.c(19):     :scheme = https
+vuser_init.c(19):     :path = /css/jpetstore.css
+vuser_init.c(19):     :authority = petstore.octoperf.com
+vuser_init.c(19):     Referer = https://petstore.octoperf.com/
+vuser_init.c(19):     Accept-Language = en-GB,en;q=0.9
+vuser_init.c(19):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+vuser_init.c(19):     ko) Chrome/113.0.0.0 Safari/537.36
+vuser_init.c(19):     Accept-Encoding = gzip, deflate, br
+vuser_init.c(19):     Accept = */*
+vuser_init.c(19): t=1191ms: 283-byte response headers for "https://petstore.octoperf.com/css/jpetstore.css" (RelFrameId=, Internal ID=2)
+vuser_init.c(19):     HTTP/2.0 200\r\n
+vuser_init.c(19):     Status: 200\r\n
+vuser_init.c(19):     date: Tue, 09 Dec 2025 09:02:10 GMT\r\n
+vuser_init.c(19):     content-type: text/css\r\n
+vuser_init.c(19):     content-length: 5973\r\n
+vuser_init.c(19):     accept-ranges: bytes\r\n
+vuser_init.c(19):     etag: W/"5973-1670877034000"\r\n
+vuser_init.c(19):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+vuser_init.c(19):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+vuser_init.c(19):     \r\n
+vuser_init.c(19): t=1192ms: 3898-byte response body for "https://petstore.octoperf.com/css/jpetstore.css" (RelFrameId=, Internal ID=2)
+vuser_init.c(19):     /**\n
+vuser_init.c(19):      *    Copyright 2010-2022 the original author or authors.\n
+vuser_init.c(19):      *\n
+vuser_init.c(19):      *    Licensed under the Apache License, Version 2.0 (the "License");\n
+vuser_init.c(19):      *    you may not use this file except in compliance with the License.\n
+vuser_init.c(19):      *    You may obtain a copy of the License at\n
+vuser_init.c(19):      *\n
+vuser_init.c(19):      *       https://www.apache.org/licenses/LICENSE-2.0\n
+vuser_init.c(19):      *\n
+vuser_init.c(19):      *    Unless required by applicable law or agreed to in writing, software\n
+vuser_init.c(19):      *    distributed under the License is distributed on an "AS IS" BASIS,\n
+vuser_init.c(19):      *    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n
+vuser_init.c(19):      *    See the License for the specific language governing permissions and\n
+vuser_init.c(19):      *    limitations under the License.\n
+vuser_init.c(19):      */\n
+vuser_init.c(19):     body {\n
+vuser_init.c(19):       margin: 0ex 10ex 0ex 10ex;\n
+vuser_init.c(19):       padding: 0ex;\n
+vuser_init.c(19):       font-family: helvetica, tahoma, arial, verdana, sans-serif;\n
+vuser_init.c(19):       font-size: 2ex;\n
+vuser_init.c(19):       color: #333;\n
+vuser_init.c(19):       background-color: #444;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     pre {\n
+vuser_init.c(19):       font-family: "Courier New", Courier, monospace;\n
+vuser_init.c(19):     \n
+vuser_init.c(19):       font-style: normal;\n
+vuser_init.c(19):       background-color: #FFFFFF;\n
+vuser_init.c(19):       white-space: pre\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     h1 {\n
+vuser_init.c(19):       margin: 1ex 0ex 1ex 0ex;\n
+vuser_init.c(19):       padding: 0ex;\n
+vuser_init.c(19):     \n
+vuser_init.c(19):       line-height: 3ex;\n
+vuser_init.c(19):       font-weight: 900;\n
+vuser_init.c(19):       color: #666;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     h2 {\n
+vuser_init.c(19):       margin: 2ex 0ex 1ex 0ex;\n
+vuser_init.c(19):       padding: 0ex;\n
+vuser_init.c(19):     \n
+vuser_init.c(19):       line-height: 2ex;\n
+vuser_init.c(19):       font-weight: 700;\n
+vuser_init.c(19):       color: #444;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     h3 {\n
+vuser_init.c(19):       margin: 1ex 0ex 1ex 0ex;\n
+vuser_init.c(19):       padding: 0ex;\n
+vuser_init.c(19):     \n
+vuser_init.c(19):       line-height: 1.6ex;\n
+vuser_init.c(19):       font-weight: 700;\n
+vuser_init.c(19):       color: #222;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     p {\n
+vuser_init.c(19):       font-family: helvetica, tahoma, arial, verdana, sans-serif;\n
+vuser_init.c(19):     \n
+vuser_init.c(19):       margin: 0ex 0ex 0ex 0ex;\n
+vuser_init.c(19):       padding: 2ex;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     img {\n
+vuser_init.c(19):       border: 0;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     li {\n
+vuser_init.c(19):       font-family: helvetica, tahoma, arial, verdana, sans-serif;\n
+vuser_init.c(19):     \n
+vuser_init.c(19):       margin: 0ex 0ex 0ex 0ex;\n
+vuser_init.c(19):       padding: 0ex;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     table {\n
+vuser_init.c(19):       border-width: 0;\n
+vuser_init.c(19):       empty-cells: show;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     td, th {\n
+vuser_init.c(19):       empty-cells: show;\n
+vuser_init.c(19):       padding: .3ex .3ex;\n
+vuser_init.c(19):       vertical-align: top;\n
+vuser_init.c(19):       text-align: left;\n
+vuser_init.c(19):       border-width: 0;\n
+vuser_init.c(19):       border-spacing: 0;\n
+vuser_init.c(19):       background-color: #ececec\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     th {\n
+vuser_init.c(19):       font-weight: bold;\n
+vuser_init.c(19):       background-color: #e2e2e2;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     a, a:visited, a:link {\n
+vuser_init.c(19):       color: #039;\n
+vuser_init.c(19):     \n
+vuser_init.c(19):       text-decoration: none;\n
+vuser_init.c(19):       font-family: helvetica, tahoma, arial, verdana, sans-serif;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     a:hover {\n
+vuser_init.c(19):       color: #69f;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     a.Button, a.Button:link, a.Button:visited {\n
+vuser_init.c(19):       padding: .3ex;\n
+vuser_init.c(19):       color: #fff;\n
+vuser_init.c(19):       background-color: #005e21;\n
+vuser_init.c(19):       text-decoration: none;\n
+vuser_init.c(19):       font-family: helvetica, tahoma, arial, verdana, sans-serif;\n
+vuser_init.c(19):       font-size: 1.5ex;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     a.Button:hover {\n
+vuser_init.c(19):       color: #000;\n
+vuser_init.c(19):       background-color: #54c07a;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #Logo {\n
+vuser_init.c(19):       width: 33%;\n
+vuser_init.c(19):       height: 9ex;\n
+vuser_init.c(19):       margin: 0ex 0ex 0ex 0ex;\n
+vuser_init.c(19):       padding: 0ex 0ex 0ex 0ex;\n
+vuser_init.c(19):       border-width: 0ex 0ex .3ex 0px;\n
+vuser_init.c(19):       border-style: solid;\n
+vuser_init.c(19):       border-color: #ccc;\n
+vuser_init.c(19):       float: left;\n
+vuser_init.c(19):       background-color: #000;\n
+vuser_init.c(19):       color: #fff;\n
+vuser_init.c(19):       line-height: 9ex;\n
+vuser_init.c(19):       voice-family: "\\"}\\"";\n
+vuser_init.c(19):       voice-family: inherit;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #Logo img {\n
+vuser_init.c(19):         max-height: 60px;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     body>#Logo {\n
+vuser_init.c(19):       height: 9ex;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #Menu {\n
+vuser_init.c(19):       width: 33%;\n
+vuser_init.c(19):       height: 9ex;\n
+vuser_init.c(19):       margin: 0ex 0ex 0ex 0ex;\n
+vuser_init.c(19):       padding: 0ex 0ex 0ex 0ex;\n
+vuser_init.c(19):       border-width: 0ex 0ex .3ex 0px;\n
+vuser_init.c(19):       border-style: solid;\n
+vuser_init.c(19):       border-color: #ccc;\n
+vuser_init.c(19):       float: left;\n
+vuser_init.c(19):       background-color: #000;\n
+vuser_init.c(19):       color: #2D97D4;\n
+vuser_init.c(19):       text-decoration: none;\n
+vuser_init.c(19):       font-family: helvetica, tahoma, arial, verdana, sans-serif;\n
+vuser_init.c(19):       text-align: center;\n
+vuser_init.c(19):       line-height: 9ex;\n
+vuser_init.c(19):       voice-family: "\\"}\\"";\n
+vuser_init.c(19):       voice-family: inherit;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #Menu, #Menu a, #Menu a:link, #Menu a:visited, #Menu a:hover {\n
+vuser_init.c(19):       color: #2D97D4;\n
+vuser_init.c(19):       text-decoration: none;\n
+vuser_init.c(19):       font-family: helvetica, tahoma, arial, verdana, sans-serif;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     body>#Menu {\n
+vuser_init.c(19):       height: 9ex;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):      {\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #Search {\n
+vuser_init.c(19):       width: 33%;\n
+vuser_init.c(19):       height: 9ex;\n
+vuser_init.c(19):       margin: 0ex 0ex 0ex 0ex;\n
+vuser_init.c(19):       padding: 0ex 0ex 0ex 0ex;\n
+vuser_init.c(19):       border-width: 0ex 0ex .3ex 0px;\n
+vuser_init.c(19):       border-style: solid;\n
+vuser_init.c(19):       border-color: #ccc;\n
+vuser_init.c(19):       float: left;\n
+vuser_init.c(19):       text-align: center;\n
+vuser_init.c(19):       background-color: #000;\n
+vuser_init.c(19):       color: #2D97D4;\n
+vuser_init.c(19):       line-height: 9ex;\n
+vuser_init.c(19):       voice-family: "\\"}\\"";\n
+vuser_init.c(19):       voice-family: inherit;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     body>#Search {\n
+vuser_init.c(19):       height: 9ex;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #Search input {\n
+vuser_init.c(19):       border-width: .1ex .1ex .1ex .1ex;\n
+vuser_init.c(19):       border-style: solid;\n
+vuser_init.c(19):       border-color: #aaa;\n
+vuser_init.c(19):       background-color: #666;\n
+vuser_init.c(19):       color: #2D97D4;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #QuickLinks {\n
+vuser_init.c(19):       text-align: center;\n
+vuser_init.c(19):       background-color: #FFF;\n
+vuser_init.c(19):       width: 99%;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #PoweredBy {\n
+vuser_init.c(19):       width: 60%;\n
+vuser_init.c(19):       overflow: hidden;\n
+vuser_init.c(19):       height: 9ex;\n
+vuser_init.c(19):       margin: 0ex 0ex 0ex 0e
+vuser_init.c(19): t=1205ms: 2075-byte response body for "https://petstore.octoperf.com/css/jpetstore.css" (RelFrameId=, Internal ID=2)
+vuser_init.c(19):     x;\n
+vuser_init.c(19):       padding: 0ex 0ex 0ex 0ex;\n
+vuser_init.c(19):       border-width: .3ex 0ex .3ex 0px;\n
+vuser_init.c(19):       border-style: solid;\n
+vuser_init.c(19):       border-color: #ccc;\n
+vuser_init.c(19):       float: left;\n
+vuser_init.c(19):       background-color: #000;\n
+vuser_init.c(19):       color: #fff;\n
+vuser_init.c(19):       line-height: 9ex;\n
+vuser_init.c(19):       voice-family: "\\"}\\"";\n
+vuser_init.c(19):       voice-family: inherit;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     body>#PoweredBy {\n
+vuser_init.c(19):       height: 9ex;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #Banner {\n
+vuser_init.c(19):       width: 39%;\n
+vuser_init.c(19):       height: 9ex;\n
+vuser_init.c(19):       margin: 0ex 0ex 0ex 0ex;\n
+vuser_init.c(19):       padding: 0ex 0ex 0ex 0ex;\n
+vuser_init.c(19):       border-width: .3ex 0ex .3ex 0px;\n
+vuser_init.c(19):       border-style: solid;\n
+vuser_init.c(19):       border-color: #ccc;\n
+vuser_init.c(19):       float: left;\n
+vuser_init.c(19):       background-color: #000;\n
+vuser_init.c(19):       color: #fff;\n
+vuser_init.c(19):       line-height: 9ex;\n
+vuser_init.c(19):       voice-family: "\\"}\\"";\n
+vuser_init.c(19):       voice-family: inherit;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     body>#Banner {\n
+vuser_init.c(19):       height: 9ex;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #Content {\n
+vuser_init.c(19):       margin: 0;\n
+vuser_init.c(19):       padding: 0ex 0ex 0ex 0ex;\n
+vuser_init.c(19):       width: 99%;\n
+vuser_init.c(19):       color: #333;\n
+vuser_init.c(19):       background-color: #FFF;\n
+vuser_init.c(19):       border-width: 0;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #Separator {\n
+vuser_init.c(19):       clear:both;\n
+vuser_init.c(19):       margin: 0;\n
+vuser_init.c(19):       height:0;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #Main {\n
+vuser_init.c(19):       margin: 0;\n
+vuser_init.c(19):       padding: 1ex;\n
+vuser_init.c(19):       color: #333;\n
+vuser_init.c(19):       background-color: #FFF;\n
+vuser_init.c(19):       border-width: 1ex 0ex 2ex 0px;\n
+vuser_init.c(19):       border-style: solid;\n
+vuser_init.c(19):       border-color: #fff;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #Sidebar {\n
+vuser_init.c(19):       float: left;\n
+vuser_init.c(19):       background:inherit;\n
+vuser_init.c(19):       width: 30%;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #MainImage {\n
+vuser_init.c(19):       float: left;\n
+vuser_init.c(19):       background:inherit;\n
+vuser_init.c(19):       text-align:center;\n
+vuser_init.c(19):       width: 50%;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #Catalog {\n
+vuser_init.c(19):       padding: 1ex;\n
+vuser_init.c(19):       background:inherit;\n
+vuser_init.c(19):       text-align:center;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #Catalog input[type="submit"]{\n
+vuser_init.c(19):       padding: .3ex;\n
+vuser_init.c(19):       color: #fff;\n
+vuser_init.c(19):       background-color: #005e21;\n
+vuser_init.c(19):       text-decoration: none;\n
+vuser_init.c(19):       font-family: helvetica, tahoma, arial, verdana, sans-serif;\n
+vuser_init.c(19):       font-size: 1.5ex;\n
+vuser_init.c(19):       border-width:0;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     #Catalog input[type="submit"]:hover {\n
+vuser_init.c(19):       color: #000;\n
+vuser_init.c(19):       background-color: #54c07a;\n
+vuser_init.c(19):       cursor:pointer;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #Catalog table{\n
+vuser_init.c(19):       margin-left:auto;\n
+vuser_init.c(19):       margin-right:auto;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #BackLink{\n
+vuser_init.c(19):       padding: 1ex;\n
+vuser_init.c(19):       float: right;\n
+vuser_init.c(19):       border-width: .1ex 0ex .1ex 0px;\n
+vuser_init.c(19):       border-style: solid;\n
+vuser_init.c(19):       border-color: #000;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #Cart{\n
+vuser_init.c(19):       width: 69.99%;\n
+vuser_init.c(19):       float: left;\n
+vuser_init.c(19):       background-color:#fff;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #MyList{\n
+vuser_init.c(19):       width: 30%;\n
+vuser_init.c(19):       float: left;\n
+vuser_init.c(19):       background-color:#ccc;\n
+vuser_init.c(19):       text-align:left;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #CTA{\n
+vuser_init.c(19):       padding-top: 15px;\n
+vuser_init.c(19):       padding-bottom: 15px;\n
+vuser_init.c(19):       width: 99%;\n
+vuser_init.c(19):       text-align: center;\n
+vuser_init.c(19):       background-color: #2D97D4;\n
+vuser_init.c(19):       color: white;\n
+vuser_init.c(19):     }\n
+vuser_init.c(19):     \n
+vuser_init.c(19):     #CTA a, #CTA a:link, #CTA a:visited, #CTA a:hover {\n
+vuser_init.c(19):       color: white;\n
+vuser_init.c(19):       text-decoration: underline;\n
+vuser_init.c(19):     }
+vuser_init.c(19): web_url("petstore.octoperf.com") was successful, 7129 body bytes, 567 header bytes  	[MsgId: MMSG-26386]
+Ending action vuser_init.
+Running Vuser...
+Starting iteration 1.
+Warning -27077: The "vuser_init" section contains web function(s) when the "Simulate a new user on each iteration" Runtime Setting is ON.  This may produce unpredictable results with multiple iterations  	[MsgId: MWAR-27077]
+Maximum number of concurrent connections per server: 6  	[MsgId: MMSG-26989]
+Starting action homePage.
+homePage.c(4): Notify: Transaction "verify title" started.
+homePage.c(6): web_reg_find started  	[MsgId: MMSG-26355]
+homePage.c(6): Registering web_reg_find was successful  	[MsgId: MMSG-26390]
+homePage.c(9): Notify: Transaction "verify title" ended with a "Pass" status (Duration: 0.0303).
+homePage.c(11): web_url("petstore.octoperf.com") started  	[MsgId: MMSG-26355]
+homePage.c(11): Retrieving data from cache for "https://petstore.octoperf.com/"  	[MsgId: MMSG-26557]
+homePage.c(11): t=1356ms: 1156-byte response body retrieved from cache for "https://petstore.octoperf.com/" (RelFrameId=1, Internal ID=3)
+homePage.c(11):     <!--\n
+homePage.c(11):     \n
+homePage.c(11):            Copyright 2010-2022 the original author or authors.\n
+homePage.c(11):     \n
+homePage.c(11):            Licensed under the Apache License, Version 2.0 (the "License");\n
+homePage.c(11):            you may not use this file except in compliance with the License.\n
+homePage.c(11):            You may obtain a copy of the License at\n
+homePage.c(11):     \n
+homePage.c(11):               https://www.apache.org/licenses/LICENSE-2.0\n
+homePage.c(11):     \n
+homePage.c(11):            Unless required by applicable law or agreed to in writing, software\n
+homePage.c(11):            distributed under the License is distributed on an "AS IS" BASIS,\n
+homePage.c(11):            WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n
+homePage.c(11):            See the License for the specific language governing permissions and\n
+homePage.c(11):            limitations under the License.\n
+homePage.c(11):     \n
+homePage.c(11):     -->\n
+homePage.c(11):     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"\n
+homePage.c(11):         "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">\n
+homePage.c(11):     \n
+homePage.c(11):     <html xmlns="http://www.w3.org/1999/xhtml">\n
+homePage.c(11):     \n
+homePage.c(11):     <head>\n
+homePage.c(11):       <title>JPetStore Demo</title>\n
+homePage.c(11):       <link rel="StyleSheet" href="css/jpetstore.css" type="text/css" media="screen"/>\n
+homePage.c(11):     </head>\n
+homePage.c(11):     \n
+homePage.c(11):     <body>\n
+homePage.c(11):     <div id="Content">\n
+homePage.c(11):       <h2>Welcome to JPetStore 6</h2>\n
+homePage.c(11):     \n
+homePage.c(11):       <p><a href="actions/Catalog.action">Enter the Store</a></p>\n
+homePage.c(11):     \n
+homePage.c(11):       <p><sub>Copyright www.mybatis.org </sub></p>\n
+homePage.c(11):     \n
+homePage.c(11):     </div>\n
+homePage.c(11):     </body>\n
+homePage.c(11):     </html>\n
+homePage.c(11): Resource "https://petstore.octoperf.com/css/jpetstore.css" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+homePage.c(11): Registered web_reg_find successful for "Text=Welcome to JPetStore 6" (count=1)  	[MsgId: MMSG-26364]
+homePage.c(11): web_url("petstore.octoperf.com") was successful, 0 body bytes, 0 header bytes  	[MsgId: MMSG-26386]
+homePage.c(21): Notify: Transaction "enter the store" started.
+homePage.c(23): web_add_header("Accept-Language") started  	[MsgId: MMSG-26355]
+homePage.c(23): web_add_header("Accept-Language") was successful  	[MsgId: MMSG-26392]
+homePage.c(29): web_reg_save_param_regexp started  	[MsgId: MMSG-26355]
+homePage.c(29): Registering web_reg_save_param_regexp was successful  	[MsgId: MMSG-26390]
+homePage.c(38): web_url("Catalog.action") started  	[MsgId: MMSG-26355]
+homePage.c(38): The request to server https://petstore.octoperf.com/actions/Catalog.action" is done with headers:
+homePage.c(38):     :method = GET
+homePage.c(38):     :scheme = https
+homePage.c(38):     :path = /actions/Catalog.action
+homePage.c(38):     :authority = petstore.octoperf.com
+homePage.c(38):     Referer = https://petstore.octoperf.com/
+homePage.c(38):     Accept-Language = en-GB,en;q=0.9
+homePage.c(38):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+homePage.c(38):     ko) Chrome/113.0.0.0 Safari/537.36
+homePage.c(38):     Accept-Encoding = gzip, deflate, br
+homePage.c(38):     Accept = */*
+homePage.c(38): t=1597ms: 300-byte response headers for "https://petstore.octoperf.com/actions/Catalog.action" (RelFrameId=1, Internal ID=4)
+homePage.c(38):     HTTP/2.0 200\r\n
+homePage.c(38):     Status: 200\r\n
+homePage.c(38):     date: Tue, 09 Dec 2025 09:02:10 GMT\r\n
+homePage.c(38):     content-type: text/html;charset=UTF-8\r\n
+homePage.c(38):     content-length: 5352\r\n
+homePage.c(38):     set-cookie: JSESSIONID=15876293A007DA491952CF25EA61D2A8; Path=/; HttpOnly\r\n
+homePage.c(38):     content-language: en-US\r\n
+homePage.c(38):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+homePage.c(38):     \r\n
+homePage.c(38): t=1600ms: 3881-byte response body for "https://petstore.octoperf.com/actions/Catalog.action" (RelFrameId=1, Internal ID=4)
+homePage.c(38):     \n
+homePage.c(38):     \n
+homePage.c(38):     \n
+homePage.c(38):     \n
+homePage.c(38):     \n
+homePage.c(38):     \n
+homePage.c(38):     \n
+homePage.c(38):     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"\n
+homePage.c(38):     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">\n
+homePage.c(38):     \n
+homePage.c(38):     <html xmlns="http://www.w3.org/1999/xhtml">\n
+homePage.c(38):     \n
+homePage.c(38):     <head>\n
+homePage.c(38):     <link rel="StyleSheet" href="../css/jpetstore.css" type="text/css"\n
+homePage.c(38):     \tmedia="screen" />\n
+homePage.c(38):     \n
+homePage.c(38):     <meta name="generator"\n
+homePage.c(38):     \tcontent="HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org" />\n
+homePage.c(38):     <title>JPetStore Demo</title>\n
+homePage.c(38):     <meta content="text/html; charset=windows-1252"\n
+homePage.c(38):     \thttp-equiv="Content-Type" />\n
+homePage.c(38):     <meta http-equiv="Cache-Control" content="max-age=0" />\n
+homePage.c(38):     <meta http-equiv="Cache-Control" content="no-cache" />\n
+homePage.c(38):     <meta http-equiv="expires" content="0" />\n
+homePage.c(38):     <meta http-equiv="Expires" content="Tue, 01 Jan 1980 1:00:00 GMT" />\n
+homePage.c(38):     <meta http-equiv="Pragma" content="no-cache" />\n
+homePage.c(38):     </head>\n
+homePage.c(38):     \n
+homePage.c(38):     <body>\n
+homePage.c(38):     \n
+homePage.c(38):     <div id="Header">\n
+homePage.c(38):     \n
+homePage.c(38):     <div id="Logo">\n
+homePage.c(38):     <div id="LogoContent">\n
+homePage.c(38):     &nbsp;\n
+homePage.c(38):     <a href="/actions/Catalog.action;jsessionid=15876293A007DA491952CF25EA61D2A8"><img src="..
+homePage.c(38):     /images/logo-topbar.svg" /></a></div>\n
+homePage.c(38):     </div>\n
+homePage.c(38):     \n
+homePage.c(38):     <div id="Menu">\n
+homePage.c(38):     <div id="MenuContent"><a href="/actions/Cart.action;jsessionid=15876293A007DA491952CF25EA6
+homePage.c(38):     1D2A8?viewCart="><img align="middle" name="img_cart" src="../images/cart.gif" /></a> <img 
+homePage.c(38):     align="middle" src="../images/separator.gif" /> \n
+homePage.c(38):     \t<a href="/actions/Account.action;jsessionid=15876293A007DA491952CF25EA61D2A8?signonForm=
+homePage.c(38):     ">Sign In</a>\n
+homePage.c(38):        <img align="middle" src="../images/separator.gif" /> <a\n
+homePage.c(38):     \thref="../help.html">?</a></div>\n
+homePage.c(38):     </div>\n
+homePage.c(38):     \n
+homePage.c(38):     <div id="Search">\n
+homePage.c(38):     <div id="SearchContent"><form method="post" action="/actions/Catalog.action;jsessionid=158
+homePage.c(38):     76293A007DA491952CF25EA61D2A8">\n
+homePage.c(38):     \t<input size="14" name="keyword" type="text" />\n
+homePage.c(38):     \t<input name="searchProducts" type="submit" value="Search" />\n
+homePage.c(38):     <div style="display: none;"><input type="hidden" name="_sourcePage" value="DA8qYZsIdWxIvUM
+homePage.c(38):     uJHpXhOG9N-jA7JjG5nGZ6Gzti8WZvGMwGaxJyNmbe70bpeag9rLczUSd5n3zd32_Ve-8S-Ect5GuC0UV" /><inpu
+homePage.c(38):     t type="hidden" name="__fp" value="IXTniJPN0S33Ooa8l2gVpUFd17dwjriBmdaqa5a5HPx8Umh8B3Gjk2u
+homePage.c(38):     cOI8GT5hk" /></div></form></div>\n
+homePage.c(38):     </div>\n
+homePage.c(38):     \n
+homePage.c(38):     <div id="QuickLinks"><a href="/actions/Catalog.action;jsessionid=15876293A007DA491952CF25E
+homePage.c(38):     A61D2A8?viewCategory=&amp;categoryId=FISH"><img src="../images/sm_fish.gif" /></a> <img sr
+homePage.c(38):     c="../images/separator.gif" /> <a href="/actions/Catalog.action;jsessionid=15876293A007DA4
+homePage.c(38):     91952CF25EA61D2A8?viewCategory=&amp;categoryId=DOGS"><img src="../images/sm_dogs.gif" /></
+homePage.c(38):     a> <img src="../images/separator.gif" /> <a href="/actions/Catalog.action;jsessionid=15876
+homePage.c(38):     293A007DA491952CF25EA61D2A8?viewCategory=&amp;categoryId=REPTILES"><img src="../images/sm_
+homePage.c(38):     reptiles.gif" /></a> <img src="../images/separator.gif" /> <a href="/actions/Catalog.actio
+homePage.c(38):     n;jsessionid=15876293A007DA491952CF25EA61D2A8?viewCategory=&amp;categoryId=CATS"><img src=
+homePage.c(38):     "../images/sm_cats.gif" /></a> <img src="../images/separator.gif" /> <a href="/actions/Cat
+homePage.c(38):     alog.action;jsessionid=15876293A007DA491952CF25EA61D2A8?viewCategory=&amp;categoryId=BIRDS
+homePage.c(38):     "><img src="../images/sm_birds.gif" /></a></div>\n
+homePage.c(38):     \n
+homePage.c(38):     </div>\n
+homePage.c(38):     \n
+homePage.c(38):     <div id="Content">\n
+homePage.c(38):     \n
+homePage.c(38):     \n
+homePage.c(38):     <div id="Welcome">\n
+homePage.c(38):     <div id="WelcomeContent"></div>\n
+homePage.c(38):     </div>\n
+homePage.c(38):     \n
+homePage.c(38):     <div id="Main">\n
+homePage.c(38):     <div id="Sidebar">\n
+homePage.c(38):     <div id="SidebarContent"><a href="/actions/Catalog.action;jsessionid=15876293A007DA491952C
+homePage.c(38):     F25EA61D2A8?viewCategory=&amp;categoryId=FISH"><img src="../images/fish_icon.gif" /></a> <
+homePage.c(38):     br />\n
+homePage.c(38):     Saltwater, Freshwater <br />\n
+homePage.c(38):     <a href="/actions/Catalog.action;jsessionid=15876293A007DA491952CF25EA61D2A8?viewCategory=
+homePage.c(38):     &amp;categoryId=DOGS"><img src="../images/dogs_icon.gif" /></a> <br />\n
+homePage.c(38):     Various Breeds <br />\n
+homePage.c(38):     <a href="/actions/Catalog.action;jsessionid=15876293A007DA491952CF25EA61D2A8?viewCategory=
+homePage.c(38):     &amp;categoryId=CATS"><img src="../images/cats_icon.gif" /></a> <br />\n
+homePage.c(38):     Various Breeds, Exotic Varieties <br />\n
+homePage.c(38):     <a href="/actions/Catalog.action;jsessionid=15876293A007DA491952CF25EA61D2A8?viewCategory=
+homePage.c(38):     &amp;categoryId=REPTILES"><img src="../images/reptiles_icon.gif" /></a> <br />\n
+homePage.c(38):     Lizards, Turtles, Snakes <br />\n
+homePage.c(38):     <a href="/actions/Catalog.action
+homePage.c(38): Resource "https://petstore.octoperf.com/css/jpetstore.css" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+homePage.c(38): Found resource "https://petstore.octoperf.com/images/logo-topbar.svg" in HTML "https://petstore.octoperf.com/actions/Catalog.action"  	[MsgId: MMSG-26659]
+homePage.c(38): The request to server https://petstore.octoperf.com/images/logo-topbar.svg" is done with headers:
+homePage.c(38):     :method = GET
+homePage.c(38):     :scheme = https
+homePage.c(38):     :path = /images/logo-topbar.svg
+homePage.c(38):     :authority = petstore.octoperf.com
+homePage.c(38):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+homePage.c(38):     Accept-Language = en-GB,en;q=0.9
+homePage.c(38):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+homePage.c(38):     ko) Chrome/113.0.0.0 Safari/537.36
+homePage.c(38):     Accept-Encoding = gzip, deflate, br
+homePage.c(38):     Accept = */*
+homePage.c(38):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+homePage.c(38): Found resource "https://petstore.octoperf.com/images/cart.gif" in HTML "https://petstore.octoperf.com/actions/Catalog.action"  	[MsgId: MMSG-26659]
+homePage.c(38): The request to server https://petstore.octoperf.com/images/cart.gif" is done with headers:
+homePage.c(38):     :method = GET
+homePage.c(38):     :scheme = https
+homePage.c(38):     :path = /images/cart.gif
+homePage.c(38):     :authority = petstore.octoperf.com
+homePage.c(38):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+homePage.c(38):     Accept-Language = en-GB,en;q=0.9
+homePage.c(38):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+homePage.c(38):     ko) Chrome/113.0.0.0 Safari/537.36
+homePage.c(38):     Accept-Encoding = gzip, deflate, br
+homePage.c(38):     Accept = */*
+homePage.c(38):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+homePage.c(38): Found resource "https://petstore.octoperf.com/images/separator.gif" in HTML "https://petstore.octoperf.com/actions/Catalog.action"  	[MsgId: MMSG-26659]
+homePage.c(38): The request to server https://petstore.octoperf.com/images/separator.gif" is done with headers:
+homePage.c(38):     :method = GET
+homePage.c(38):     :scheme = https
+homePage.c(38):     :path = /images/separator.gif
+homePage.c(38):     :authority = petstore.octoperf.com
+homePage.c(38):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+homePage.c(38):     Accept-Language = en-GB,en;q=0.9
+homePage.c(38):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+homePage.c(38):     ko) Chrome/113.0.0.0 Safari/537.36
+homePage.c(38):     Accept-Encoding = gzip, deflate, br
+homePage.c(38):     Accept = */*
+homePage.c(38):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+homePage.c(38): Found resource "https://petstore.octoperf.com/images/sm_fish.gif" in HTML "https://petstore.octoperf.com/actions/Catalog.action"  	[MsgId: MMSG-26659]
+homePage.c(38): The request to server https://petstore.octoperf.com/images/sm_fish.gif" is done with headers:
+homePage.c(38):     :method = GET
+homePage.c(38):     :scheme = https
+homePage.c(38):     :path = /images/sm_fish.gif
+homePage.c(38):     :authority = petstore.octoperf.com
+homePage.c(38):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+homePage.c(38):     Accept-Language = en-GB,en;q=0.9
+homePage.c(38):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+homePage.c(38):     ko) Chrome/113.0.0.0 Safari/537.36
+homePage.c(38):     Accept-Encoding = gzip, deflate, br
+homePage.c(38):     Accept = */*
+homePage.c(38):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+homePage.c(38): Found resource "https://petstore.octoperf.com/images/sm_dogs.gif" in HTML "https://petstore.octoperf.com/actions/Catalog.action"  	[MsgId: MMSG-26659]
+homePage.c(38): The request to server https://petstore.octoperf.com/images/sm_dogs.gif" is done with headers:
+homePage.c(38):     :method = GET
+homePage.c(38):     :scheme = https
+homePage.c(38):     :path = /images/sm_dogs.gif
+homePage.c(38):     :authority = petstore.octoperf.com
+homePage.c(38):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+homePage.c(38):     Accept-Language = en-GB,en;q=0.9
+homePage.c(38):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+homePage.c(38):     ko) Chrome/113.0.0.0 Safari/537.36
+homePage.c(38):     Accept-Encoding = gzip, deflate, br
+homePage.c(38):     Accept = */*
+homePage.c(38):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+homePage.c(38): Found resource "https://petstore.octoperf.com/images/sm_reptiles.gif" in HTML "https://petstore.octoperf.com/actions/Catalog.action"  	[MsgId: MMSG-26659]
+homePage.c(38): The request to server https://petstore.octoperf.com/images/sm_reptiles.gif" is done with headers:
+homePage.c(38):     :method = GET
+homePage.c(38):     :scheme = https
+homePage.c(38):     :path = /images/sm_reptiles.gif
+homePage.c(38):     :authority = petstore.octoperf.com
+homePage.c(38):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+homePage.c(38):     Accept-Language = en-GB,en;q=0.9
+homePage.c(38):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+homePage.c(38):     ko) Chrome/113.0.0.0 Safari/537.36
+homePage.c(38):     Accept-Encoding = gzip, deflate, br
+homePage.c(38):     Accept = */*
+homePage.c(38):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+homePage.c(38): Found resource "https://petstore.octoperf.com/images/sm_cats.gif" in HTML "https://petstore.octoperf.com/actions/Catalog.action"  	[MsgId: MMSG-26659]
+homePage.c(38): The request to server https://petstore.octoperf.com/images/sm_cats.gif" is done with headers:
+homePage.c(38):     :method = GET
+homePage.c(38):     :scheme = https
+homePage.c(38):     :path = /images/sm_cats.gif
+homePage.c(38):     :authority = petstore.octoperf.com
+homePage.c(38):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+homePage.c(38):     Accept-Language = en-GB,en;q=0.9
+homePage.c(38):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+homePage.c(38):     ko) Chrome/113.0.0.0 Safari/537.36
+homePage.c(38):     Accept-Encoding = gzip, deflate, br
+homePage.c(38):     Accept = */*
+homePage.c(38):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+homePage.c(38): Found resource "https://petstore.octoperf.com/images/sm_birds.gif" in HTML "https://petstore.octoperf.com/actions/Catalog.action"  	[MsgId: MMSG-26659]
+homePage.c(38): The request to server https://petstore.octoperf.com/images/sm_birds.gif" is done with headers:
+homePage.c(38):     :method = GET
+homePage.c(38):     :scheme = https
+homePage.c(38):     :path = /images/sm_birds.gif
+homePage.c(38):     :authority = petstore.octoperf.com
+homePage.c(38):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+homePage.c(38):     Accept-Language = en-GB,en;q=0.9
+homePage.c(38):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+homePage.c(38):     ko) Chrome/113.0.0.0 Safari/537.36
+homePage.c(38):     Accept-Encoding = gzip, deflate, br
+homePage.c(38):     Accept = */*
+homePage.c(38):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+homePage.c(38): Found resource "https://petstore.octoperf.com/images/fish_icon.gif" in HTML "https://petstore.octoperf.com/actions/Catalog.action"  	[MsgId: MMSG-26659]
+homePage.c(38): The request to server https://petstore.octoperf.com/images/fish_icon.gif" is done with headers:
+homePage.c(38):     :method = GET
+homePage.c(38):     :scheme = https
+homePage.c(38):     :path = /images/fish_icon.gif
+homePage.c(38):     :authority = petstore.octoperf.com
+homePage.c(38):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+homePage.c(38):     Accept-Language = en-GB,en;q=0.9
+homePage.c(38):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+homePage.c(38):     ko) Chrome/113.0.0.0 Safari/537.36
+homePage.c(38):     Accept-Encoding = gzip, deflate, br
+homePage.c(38):     Accept = */*
+homePage.c(38):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+homePage.c(38): Found resource "https://petstore.octoperf.com/images/dogs_icon.gif" in HTML "https://petstore.octoperf.com/actions/Catalog.action"  	[MsgId: MMSG-26659]
+homePage.c(38): The request to server https://petstore.octoperf.com/images/dogs_icon.gif" is done with headers:
+homePage.c(38):     :method = GET
+homePage.c(38):     :scheme = https
+homePage.c(38):     :path = /images/dogs_icon.gif
+homePage.c(38):     :authority = petstore.octoperf.com
+homePage.c(38):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+homePage.c(38):     Accept-Language = en-GB,en;q=0.9
+homePage.c(38):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+homePage.c(38):     ko) Chrome/113.0.0.0 Safari/537.36
+homePage.c(38):     Accept-Encoding = gzip, deflate, br
+homePage.c(38):     Accept = */*
+homePage.c(38):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+homePage.c(38): Found resource "https://petstore.octoperf.com/images/cats_icon.gif" in HTML "https://petstore.octoperf.com/actions/Catalog.action"  	[MsgId: MMSG-26659]
+homePage.c(38): The request to server https://petstore.octoperf.com/images/cats_icon.gif" is done with headers:
+homePage.c(38):     :method = GET
+homePage.c(38):     :scheme = https
+homePage.c(38):     :path = /images/cats_icon.gif
+homePage.c(38):     :authority = petstore.octoperf.com
+homePage.c(38):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+homePage.c(38):     Accept-Language = en-GB,en;q=0.9
+homePage.c(38):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+homePage.c(38):     ko) Chrome/113.0.0.0 Safari/537.36
+homePage.c(38):     Accept-Encoding = gzip, deflate, br
+homePage.c(38):     Accept = */*
+homePage.c(38):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+homePage.c(38): Found resource "https://petstore.octoperf.com/images/reptiles_icon.gif" in HTML "https://petstore.octoperf.com/actions/Catalog.action"  	[MsgId: MMSG-26659]
+homePage.c(38): The request to server https://petstore.octoperf.com/images/reptiles_icon.gif" is done with headers:
+homePage.c(38):     :method = GET
+homePage.c(38):     :scheme = https
+homePage.c(38):     :path = /images/reptiles_icon.gif
+homePage.c(38):     :authority = petstore.octoperf.com
+homePage.c(38):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+homePage.c(38):     Accept-Language = en-GB,en;q=0.9
+homePage.c(38):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+homePage.c(38):     ko) Chrome/113.0.0.0 Safari/537.36
+homePage.c(38):     Accept-Encoding = gzip, deflate, br
+homePage.c(38):     Accept = */*
+homePage.c(38):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+homePage.c(38): t=1622ms: 1471-byte response body for "https://petstore.octoperf.com/actions/Catalog.action" (RelFrameId=1, Internal ID=4)
+homePage.c(38):     ;jsessionid=15876293A007DA491952CF25EA61D2A8?viewCategory=&amp;categoryId=BIRDS"><img src=
+homePage.c(38):     "../images/birds_icon.gif" /></a> <br />\n
+homePage.c(38):     Exotic Varieties</div>\n
+homePage.c(38):     </div>\n
+homePage.c(38):     \n
+homePage.c(38):     <div id="MainImage">\n
+homePage.c(38):     <div id="MainImageContent">\n
+homePage.c(38):       <map name="estoremap">\n
+homePage.c(38):     \t<area alt="Birds" coords="72,2,280,250"\n
+homePage.c(38):     \t\thref="Catalog.action?viewCategory=&categoryId=BIRDS" shape="RECT" />\n
+homePage.c(38):     \t<area alt="Fish" coords="2,180,72,250"\n
+homePage.c(38):     \t\thref="Catalog.action?viewCategory=&categoryId=FISH" shape="RECT" />\n
+homePage.c(38):     \t<area alt="Dogs" coords="60,250,130,320"\n
+homePage.c(38):     \t\thref="Catalog.action?viewCategory=&categoryId=DOGS" shape="RECT" />\n
+homePage.c(38):     \t<area alt="Reptiles" coords="140,270,210,340"\n
+homePage.c(38):     \t\thref="Catalog.action?viewCategory=&categoryId=REPTILES" shape="RECT" />\n
+homePage.c(38):     \t<area alt="Cats" coords="225,240,295,310"\n
+homePage.c(38):     \t\thref="Catalog.action?viewCategory=&categoryId=CATS" shape="RECT" />\n
+homePage.c(38):     \t<area alt="Birds" coords="280,180,350,250"\n
+homePage.c(38):     \t\thref="Catalog.action?viewCategory=&categoryId=BIRDS" shape="RECT" />\n
+homePage.c(38):       </map>\n
+homePage.c(38):       <img height="355" src="../images/splash.gif" align="middle"\n
+homePage.c(38):     \tusemap="#estoremap" width="350" /></div>\n
+homePage.c(38):     </div>\n
+homePage.c(38):     \n
+homePage.c(38):     <div id="Separator">&nbsp;</div>\n
+homePage.c(38):     </div>\n
+homePage.c(38):     \n
+homePage.c(38):     \n
+homePage.c(38):     </div>\n
+homePage.c(38):     \n
+homePage.c(38):     <div id="CTA">\n
+homePage.c(38):     Elevate you load-testing with <a href="https://octoperf.com">OctoPerf</a>!\n
+homePage.c(38):     </div>\n
+homePage.c(38):     \n
+homePage.c(38):     <div id="Footer">\n
+homePage.c(38):     \n
+homePage.c(38):     <div id="PoweredBy">\n
+homePage.c(38):     &nbsp;&nbsp;Hosted by <a href="https://octoperf.com" target="_blank">https://octoperf.com<
+homePage.c(38):     /a>&nbsp;|&nbsp;Powered by <a href="https://mybatis.org/" target="_blank">www.mybatis.org<
+homePage.c(38):     /a>\n
+homePage.c(38):     </div>\n
+homePage.c(38):     \n
+homePage.c(38):     <div id="Banner"></div>\n
+homePage.c(38):     \n
+homePage.c(38):     </div>\n
+homePage.c(38):     \n
+homePage.c(38):     </body>\n
+homePage.c(38):     </html>\n
+homePage.c(38):     \n
+homePage.c(38):     \n
+homePage.c(38): Found resource "https://petstore.octoperf.com/images/birds_icon.gif" in HTML "https://petstore.octoperf.com/actions/Catalog.action"  	[MsgId: MMSG-26659]
+homePage.c(38): The request to server https://petstore.octoperf.com/images/birds_icon.gif" is done with headers:
+homePage.c(38):     :method = GET
+homePage.c(38):     :scheme = https
+homePage.c(38):     :path = /images/birds_icon.gif
+homePage.c(38):     :authority = petstore.octoperf.com
+homePage.c(38):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+homePage.c(38):     Accept-Language = en-GB,en;q=0.9
+homePage.c(38):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+homePage.c(38):     ko) Chrome/113.0.0.0 Safari/537.36
+homePage.c(38):     Accept-Encoding = gzip, deflate, br
+homePage.c(38):     Accept = */*
+homePage.c(38):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+homePage.c(38): Found resource "https://petstore.octoperf.com/images/splash.gif" in HTML "https://petstore.octoperf.com/actions/Catalog.action"  	[MsgId: MMSG-26659]
+homePage.c(38): The request to server https://petstore.octoperf.com/images/splash.gif" is done with headers:
+homePage.c(38):     :method = GET
+homePage.c(38):     :scheme = https
+homePage.c(38):     :path = /images/splash.gif
+homePage.c(38):     :authority = petstore.octoperf.com
+homePage.c(38):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+homePage.c(38):     Accept-Language = en-GB,en;q=0.9
+homePage.c(38):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+homePage.c(38):     ko) Chrome/113.0.0.0 Safari/537.36
+homePage.c(38):     Accept-Encoding = gzip, deflate, br
+homePage.c(38):     Accept = */*
+homePage.c(38):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+homePage.c(38): Notify: Saving Parameter "jsessionid = 15876293A007DA491952CF25EA61D2A8?viewCategory=".
+homePage.c(38): t=1773ms: 290-byte response headers for "https://petstore.octoperf.com/images/logo-topbar.svg" (RelFrameId=, Internal ID=5)
+homePage.c(38):     HTTP/2.0 200\r\n
+homePage.c(38):     Status: 200\r\n
+homePage.c(38):     date: Tue, 09 Dec 2025 09:02:11 GMT\r\n
+homePage.c(38):     content-type: image/svg+xml\r\n
+homePage.c(38):     content-length: 16288\r\n
+homePage.c(38):     accept-ranges: bytes\r\n
+homePage.c(38):     etag: W/"16288-1670877034000"\r\n
+homePage.c(38):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+homePage.c(38):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+homePage.c(38):     \r\n
+homePage.c(38): t=1777ms: 3891-byte response body for "https://petstore.octoperf.com/images/logo-topbar.svg" (RelFrameId=, Internal ID=5)
+homePage.c(38): t=1777ms: 4087-byte response body for "https://petstore.octoperf.com/images/logo-topbar.svg" (RelFrameId=, Internal ID=5)
+homePage.c(38): t=1777ms: 9-byte response body for "https://petstore.octoperf.com/images/logo-topbar.svg" (RelFrameId=, Internal ID=5)
+homePage.c(38): t=1777ms: 4087-byte response body for "https://petstore.octoperf.com/images/logo-topbar.svg" (RelFrameId=, Internal ID=5)
+homePage.c(38): t=1777ms: 9-byte response body for "https://petstore.octoperf.com/images/logo-topbar.svg" (RelFrameId=, Internal ID=5)
+homePage.c(38): t=1917ms: 4087-byte response body for "https://petstore.octoperf.com/images/logo-topbar.svg" (RelFrameId=, Internal ID=5)
+homePage.c(38): t=1917ms: 9-byte response body for "https://petstore.octoperf.com/images/logo-topbar.svg" (RelFrameId=, Internal ID=5)
+homePage.c(38): t=1918ms: 109-byte response body for "https://petstore.octoperf.com/images/logo-topbar.svg" (RelFrameId=, Internal ID=5)
+homePage.c(38): t=1920ms: 284-byte response headers for "https://petstore.octoperf.com/images/cart.gif" (RelFrameId=, Internal ID=6)
+homePage.c(38):     HTTP/2.0 200\r\n
+homePage.c(38):     Status: 200\r\n
+homePage.c(38):     date: Tue, 09 Dec 2025 09:02:11 GMT\r\n
+homePage.c(38):     content-type: image/gif\r\n
+homePage.c(38):     content-length: 1660\r\n
+homePage.c(38):     accept-ranges: bytes\r\n
+homePage.c(38):     etag: W/"1660-1670877034000"\r\n
+homePage.c(38):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+homePage.c(38):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+homePage.c(38):     \r\n
+homePage.c(38): t=1922ms: 1660-byte response body for "https://petstore.octoperf.com/images/cart.gif" (RelFrameId=, Internal ID=6)
+homePage.c(38): t=1923ms: 282-byte response headers for "https://petstore.octoperf.com/images/sm_fish.gif" (RelFrameId=, Internal ID=8)
+homePage.c(38):     HTTP/2.0 200\r\n
+homePage.c(38):     Status: 200\r\n
+homePage.c(38):     date: Tue, 09 Dec 2025 09:02:11 GMT\r\n
+homePage.c(38):     content-type: image/gif\r\n
+homePage.c(38):     content-length: 271\r\n
+homePage.c(38):     accept-ranges: bytes\r\n
+homePage.c(38):     etag: W/"271-1670877034000"\r\n
+homePage.c(38):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+homePage.c(38):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+homePage.c(38):     \r\n
+homePage.c(38): t=1924ms: 271-byte response body for "https://petstore.octoperf.com/images/sm_fish.gif" (RelFrameId=, Internal ID=8)
+homePage.c(38): t=1924ms: 280-byte response headers for "https://petstore.octoperf.com/images/separator.gif" (RelFrameId=, Internal ID=7)
+homePage.c(38):     HTTP/2.0 200\r\n
+homePage.c(38):     Status: 200\r\n
+homePage.c(38):     date: Tue, 09 Dec 2025 09:02:11 GMT\r\n
+homePage.c(38):     content-type: image/gif\r\n
+homePage.c(38):     content-length: 46\r\n
+homePage.c(38):     accept-ranges: bytes\r\n
+homePage.c(38):     etag: W/"46-1670877034000"\r\n
+homePage.c(38):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+homePage.c(38):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+homePage.c(38):     \r\n
+homePage.c(38): t=1925ms: 46-byte response body for "https://petstore.octoperf.com/images/separator.gif" (RelFrameId=, Internal ID=7)
+homePage.c(38): t=1926ms: 282-byte response headers for "https://petstore.octoperf.com/images/sm_reptiles.gif" (RelFrameId=, Internal ID=10)
+homePage.c(38):     HTTP/2.0 200\r\n
+homePage.c(38):     Status: 200\r\n
+homePage.c(38):     date: Tue, 09 Dec 2025 09:02:11 GMT\r\n
+homePage.c(38):     content-type: image/gif\r\n
+homePage.c(38):     content-length: 398\r\n
+homePage.c(38):     accept-ranges: bytes\r\n
+homePage.c(38):     etag: W/"398-1670877034000"\r\n
+homePage.c(38):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+homePage.c(38):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+homePage.c(38):     \r\n
+homePage.c(38): t=1927ms: 398-byte response body for "https://petstore.octoperf.com/images/sm_reptiles.gif" (RelFrameId=, Internal ID=10)
+homePage.c(38): t=1927ms: 282-byte response headers for "https://petstore.octoperf.com/images/cats_icon.gif" (RelFrameId=, Internal ID=15)
+homePage.c(38):     HTTP/2.0 200\r\n
+homePage.c(38):     Status: 200\r\n
+homePage.c(38):     date: Tue, 09 Dec 2025 09:02:11 GMT\r\n
+homePage.c(38):     content-type: image/gif\r\n
+homePage.c(38):     content-length: 408\r\n
+homePage.c(38):     accept-ranges: bytes\r\n
+homePage.c(38):     etag: W/"408-1670877034000"\r\n
+homePage.c(38):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+homePage.c(38):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+homePage.c(38):     \r\n
+homePage.c(38): t=1928ms: 408-byte response body for "https://petstore.octoperf.com/images/cats_icon.gif" (RelFrameId=, Internal ID=15)
+homePage.c(38): t=1929ms: 282-byte response headers for "https://petstore.octoperf.com/images/fish_icon.gif" (RelFrameId=, Internal ID=13)
+homePage.c(38):     HTTP/2.0 200\r\n
+homePage.c(38):     Status: 200\r\n
+homePage.c(38):     date: Tue, 09 Dec 2025 09:02:11 GMT\r\n
+homePage.c(38):     content-type: image/gif\r\n
+homePage.c(38):     content-length: 439\r\n
+homePage.c(38):     accept-ranges: bytes\r\n
+homePage.c(38):     etag: W/"439-1670877034000"\r\n
+homePage.c(38):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+homePage.c(38):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+homePage.c(38):     \r\n
+homePage.c(38): t=1930ms: 439-byte response body for "https://petstore.octoperf.com/images/fish_icon.gif" (RelFrameId=, Internal ID=13)
+homePage.c(38): t=1930ms: 282-byte response headers for "https://petstore.octoperf.com/images/dogs_icon.gif" (RelFrameId=, Internal ID=14)
+homePage.c(38):     HTTP/2.0 200\r\n
+homePage.c(38):     Status: 200\r\n
+homePage.c(38):     date: Tue, 09 Dec 2025 09:02:11 GMT\r\n
+homePage.c(38):     content-type: image/gif\r\n
+homePage.c(38):     content-length: 468\r\n
+homePage.c(38):     accept-ranges: bytes\r\n
+homePage.c(38):     etag: W/"468-1670877034000"\r\n
+homePage.c(38):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+homePage.c(38):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+homePage.c(38):     \r\n
+homePage.c(38): t=1931ms: 468-byte response body for "https://petstore.octoperf.com/images/dogs_icon.gif" (RelFrameId=, Internal ID=14)
+homePage.c(38): t=1931ms: 282-byte response headers for "https://petstore.octoperf.com/images/sm_birds.gif" (RelFrameId=, Internal ID=12)
+homePage.c(38):     HTTP/2.0 200\r\n
+homePage.c(38):     Status: 200\r\n
+homePage.c(38):     date: Tue, 09 Dec 2025 09:02:11 GMT\r\n
+homePage.c(38):     content-type: image/gif\r\n
+homePage.c(38):     content-length: 251\r\n
+homePage.c(38):     accept-ranges: bytes\r\n
+homePage.c(38):     etag: W/"251-1670877034000"\r\n
+homePage.c(38):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+homePage.c(38):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+homePage.c(38):     \r\n
+homePage.c(38): t=1932ms: 251-byte response body for "https://petstore.octoperf.com/images/sm_birds.gif" (RelFrameId=, Internal ID=12)
+homePage.c(38): t=1933ms: 282-byte response headers for "https://petstore.octoperf.com/images/sm_dogs.gif" (RelFrameId=, Internal ID=9)
+homePage.c(38):     HTTP/2.0 200\r\n
+homePage.c(38):     Status: 200\r\n
+homePage.c(38):     date: Tue, 09 Dec 2025 09:02:11 GMT\r\n
+homePage.c(38):     content-type: image/gif\r\n
+homePage.c(38):     content-length: 306\r\n
+homePage.c(38):     accept-ranges: bytes\r\n
+homePage.c(38):     etag: W/"306-1670877034000"\r\n
+homePage.c(38):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+homePage.c(38):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+homePage.c(38):     \r\n
+homePage.c(38): t=1934ms: 306-byte response body for "https://petstore.octoperf.com/images/sm_dogs.gif" (RelFrameId=, Internal ID=9)
+homePage.c(38): t=1934ms: 286-byte response headers for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38):     HTTP/2.0 200\r\n
+homePage.c(38):     Status: 200\r\n
+homePage.c(38):     date: Tue, 09 Dec 2025 09:02:11 GMT\r\n
+homePage.c(38):     content-type: image/gif\r\n
+homePage.c(38):     content-length: 36097\r\n
+homePage.c(38):     accept-ranges: bytes\r\n
+homePage.c(38):     etag: W/"36097-1670877034000"\r\n
+homePage.c(38):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+homePage.c(38):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+homePage.c(38):     \r\n
+homePage.c(38): t=1936ms: 3895-byte response body for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38): t=2061ms: 4087-byte response body for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38): t=2061ms: 9-byte response body for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38): t=2061ms: 4087-byte response body for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38): t=2061ms: 9-byte response body for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38): t=2062ms: 4087-byte response body for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38): t=2062ms: 9-byte response body for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38): t=2062ms: 4087-byte response body for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38): t=2062ms: 9-byte response body for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38): t=2063ms: 4087-byte response body for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38): t=2063ms: 9-byte response body for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38): t=2063ms: 4087-byte response body for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38): t=2063ms: 9-byte response body for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38): t=2063ms: 4048-byte response body for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38): t=2063ms: 282-byte response headers for "https://petstore.octoperf.com/images/reptiles_icon.gif" (RelFrameId=, Internal ID=16)
+homePage.c(38):     HTTP/2.0 200\r\n
+homePage.c(38):     Status: 200\r\n
+homePage.c(38):     date: Tue, 09 Dec 2025 09:02:11 GMT\r\n
+homePage.c(38):     content-type: image/gif\r\n
+homePage.c(38):     content-length: 669\r\n
+homePage.c(38):     accept-ranges: bytes\r\n
+homePage.c(38):     etag: W/"669-1670877034000"\r\n
+homePage.c(38):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+homePage.c(38):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+homePage.c(38):     \r\n
+homePage.c(38): t=2064ms: 282-byte response headers for "https://petstore.octoperf.com/images/birds_icon.gif" (RelFrameId=, Internal ID=17)
+homePage.c(38):     HTTP/2.0 200\r\n
+homePage.c(38):     Status: 200\r\n
+homePage.c(38):     date: Tue, 09 Dec 2025 09:02:11 GMT\r\n
+homePage.c(38):     content-type: image/gif\r\n
+homePage.c(38):     content-length: 471\r\n
+homePage.c(38):     accept-ranges: bytes\r\n
+homePage.c(38):     etag: W/"471-1670877034000"\r\n
+homePage.c(38):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+homePage.c(38):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+homePage.c(38):     \r\n
+homePage.c(38): t=2066ms: 282-byte response headers for "https://petstore.octoperf.com/images/sm_cats.gif" (RelFrameId=, Internal ID=11)
+homePage.c(38):     HTTP/2.0 200\r\n
+homePage.c(38):     Status: 200\r\n
+homePage.c(38):     date: Tue, 09 Dec 2025 09:02:11 GMT\r\n
+homePage.c(38):     content-type: image/gif\r\n
+homePage.c(38):     content-length: 289\r\n
+homePage.c(38):     accept-ranges: bytes\r\n
+homePage.c(38):     etag: W/"289-1670877034000"\r\n
+homePage.c(38):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+homePage.c(38):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+homePage.c(38):     \r\n
+homePage.c(38): t=2080ms: 48-byte response body for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38): t=2080ms: 3530-byte response body for "https://petstore.octoperf.com/images/splash.gif" (RelFrameId=, Internal ID=18)
+homePage.c(38): t=2081ms: 669-byte response body for "https://petstore.octoperf.com/images/reptiles_icon.gif" (RelFrameId=, Internal ID=16)
+homePage.c(38): t=2081ms: 471-byte response body for "https://petstore.octoperf.com/images/birds_icon.gif" (RelFrameId=, Internal ID=17)
+homePage.c(38): t=2082ms: 289-byte response body for "https://petstore.octoperf.com/images/sm_cats.gif" (RelFrameId=, Internal ID=11)
+homePage.c(38): web_url("Catalog.action") was successful, 63413 body bytes, 4260 header bytes  	[MsgId: MMSG-26386]
+homePage.c(47): Notify: Transaction "enter the store" ended with a "Pass" status (Duration: 0.7434 Wasted Time: 0.0219).
+Ending action homePage.
+Starting action buyItem.
+buyItem.c(4): Notify: Transaction "select type" started.
+buyItem.c(6): web_add_auto_header("Accept-Language") started  	[MsgId: MMSG-26355]
+buyItem.c(6): web_add_auto_header("Accept-Language") was successful  	[MsgId: MMSG-26392]
+buyItem.c(9): web_url("Catalog.action;jsessionid=CFFD3CA7B7F6A08CEFCF64434DD36EDC") started  	[MsgId: MMSG-26355]
+buyItem.c(9): Notify: Parameter Substitution: parameter "jsessionid" =  "15876293A007DA491952CF25EA61D2A8?viewCategory="
+buyItem.c(9): The request to server https://petstore.octoperf.com/actions/Catalog.action;jsessionid=15876293A007DA491952CF25EA61D2A8?viewCategory=&categoryId=FISH" is done with headers:
+buyItem.c(9):     :method = GET
+buyItem.c(9):     :scheme = https
+buyItem.c(9):     :path = /actions/Catalog.action;jsessionid=15876293A007DA491952CF25EA61D2A8?viewCategory=&
+buyItem.c(9):     categoryId=FISH
+buyItem.c(9):     :authority = petstore.octoperf.com
+buyItem.c(9):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+buyItem.c(9):     Accept-Language = en-GB,en;q=0.9
+buyItem.c(9):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+buyItem.c(9):     ko) Chrome/113.0.0.0 Safari/537.36
+buyItem.c(9):     Accept-Encoding = gzip, deflate, br
+buyItem.c(9):     Accept = */*
+buyItem.c(9):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+buyItem.c(9): t=2412ms: 225-byte response headers for "https://petstore.octoperf.com/actions/Catalog.action;jsessionid=15876293A007DA491952CF25EA61D2A8?viewCategory=&categoryId=FISH" (RelFrameId=1, Internal ID=19)
+buyItem.c(9):     HTTP/2.0 200\r\n
+buyItem.c(9):     Status: 200\r\n
+buyItem.c(9):     date: Tue, 09 Dec 2025 09:02:11 GMT\r\n
+buyItem.c(9):     content-type: text/html;charset=UTF-8\r\n
+buyItem.c(9):     content-length: 3691\r\n
+buyItem.c(9):     content-language: en-US\r\n
+buyItem.c(9):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+buyItem.c(9):     \r\n
+buyItem.c(9): t=2414ms: 3691-byte response body for "https://petstore.octoperf.com/actions/Catalog.action;jsessionid=15876293A007DA491952CF25EA61D2A8?viewCategory=&categoryId=FISH" (RelFrameId=1, Internal ID=19)
+buyItem.c(9):     \n
+buyItem.c(9):     \n
+buyItem.c(9):     \n
+buyItem.c(9):     \n
+buyItem.c(9):     \n
+buyItem.c(9):     \n
+buyItem.c(9):     \n
+buyItem.c(9):     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"\n
+buyItem.c(9):     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">\n
+buyItem.c(9):     \n
+buyItem.c(9):     <html xmlns="http://www.w3.org/1999/xhtml">\n
+buyItem.c(9):     \n
+buyItem.c(9):     <head>\n
+buyItem.c(9):     <link rel="StyleSheet" href="../css/jpetstore.css" type="text/css"\n
+buyItem.c(9):     \tmedia="screen" />\n
+buyItem.c(9):     \n
+buyItem.c(9):     <meta name="generator"\n
+buyItem.c(9):     \tcontent="HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org" />\n
+buyItem.c(9):     <title>JPetStore Demo</title>\n
+buyItem.c(9):     <meta content="text/html; charset=windows-1252"\n
+buyItem.c(9):     \thttp-equiv="Content-Type" />\n
+buyItem.c(9):     <meta http-equiv="Cache-Control" content="max-age=0" />\n
+buyItem.c(9):     <meta http-equiv="Cache-Control" content="no-cache" />\n
+buyItem.c(9):     <meta http-equiv="expires" content="0" />\n
+buyItem.c(9):     <meta http-equiv="Expires" content="Tue, 01 Jan 1980 1:00:00 GMT" />\n
+buyItem.c(9):     <meta http-equiv="Pragma" content="no-cache" />\n
+buyItem.c(9):     </head>\n
+buyItem.c(9):     \n
+buyItem.c(9):     <body>\n
+buyItem.c(9):     \n
+buyItem.c(9):     <div id="Header">\n
+buyItem.c(9):     \n
+buyItem.c(9):     <div id="Logo">\n
+buyItem.c(9):     <div id="LogoContent">\n
+buyItem.c(9):     &nbsp;\n
+buyItem.c(9):     <a href="/actions/Catalog.action"><img src="../images/logo-topbar.svg" /></a></div>\n
+buyItem.c(9):     </div>\n
+buyItem.c(9):     \n
+buyItem.c(9):     <div id="Menu">\n
+buyItem.c(9):     <div id="MenuContent"><a href="/actions/Cart.action?viewCart="><img align="middle" name="i
+buyItem.c(9):     mg_cart" src="../images/cart.gif" /></a> <img align="middle" src="../images/separator.gif"
+buyItem.c(9):      /> \n
+buyItem.c(9):     \t<a href="/actions/Account.action?signonForm=">Sign In</a>\n
+buyItem.c(9):        <img align="middle" src="../images/separator.gif" /> <a\n
+buyItem.c(9):     \thref="../help.html">?</a></div>\n
+buyItem.c(9):     </div>\n
+buyItem.c(9):     \n
+buyItem.c(9):     <div id="Search">\n
+buyItem.c(9):     <div id="SearchContent"><form method="post" action="/actions/Catalog.action">\n
+buyItem.c(9):     \t<input size="14" name="keyword" type="text" />\n
+buyItem.c(9):     \t<input name="searchProducts" type="submit" value="Search" />\n
+buyItem.c(9):     <div style="display: none;"><input type="hidden" name="_sourcePage" value="JQZJ7tkXiDTcAvz
+buyItem.c(9):     5nZCChpzuzD53aBmuKfG4a2rq0sIMS6MLHMNsUW63SxsfbZ58tzUhjSXhLCtpNnKL_aMNJU9CZk1q2Te_dCmH1Jovx
+buyItem.c(9):     hc=" /><input type="hidden" name="__fp" value="hXdg4bW80ffImdjm_gshB-xCNQNFMZ02NYbIiIhXb_a
+buyItem.c(9):     njEfWWizqWNO85pNCakAB" /></div></form></div>\n
+buyItem.c(9):     </div>\n
+buyItem.c(9):     \n
+buyItem.c(9):     <div id="QuickLinks"><a href="/actions/Catalog.action?viewCategory=&amp;categoryId=FISH"><
+buyItem.c(9):     img src="../images/sm_fish.gif" /></a> <img src="../images/separator.gif" /> <a href="/act
+buyItem.c(9):     ions/Catalog.action?viewCategory=&amp;categoryId=DOGS"><img src="../images/sm_dogs.gif" />
+buyItem.c(9):     </a> <img src="../images/separator.gif" /> <a href="/actions/Catalog.action?viewCategory=&
+buyItem.c(9):     amp;categoryId=REPTILES"><img src="../images/sm_reptiles.gif" /></a> <img src="../images/s
+buyItem.c(9):     eparator.gif" /> <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=CATS"><img 
+buyItem.c(9):     src="../images/sm_cats.gif" /></a> <img src="../images/separator.gif" /> <a href="/actions
+buyItem.c(9):     /Catalog.action?viewCategory=&amp;categoryId=BIRDS"><img src="../images/sm_birds.gif" /></
+buyItem.c(9):     a></div>\n
+buyItem.c(9):     \n
+buyItem.c(9):     </div>\n
+buyItem.c(9):     \n
+buyItem.c(9):     <div id="Content">\n
+buyItem.c(9):     \n
+buyItem.c(9):     \n
+buyItem.c(9):     <div id="BackLink"><a href="/actions/Catalog.action">Return to Main Menu</a></div>\n
+buyItem.c(9):     \n
+buyItem.c(9):     <div id="Catalog">\n
+buyItem.c(9):     \n
+buyItem.c(9):     <h2>Fish</h2>\n
+buyItem.c(9):     \n
+buyItem.c(9):     <table>\n
+buyItem.c(9):     \t<tr>\n
+buyItem.c(9):     \t\t<th>Product ID</th>\n
+buyItem.c(9):     \t\t<th>Name</th>\n
+buyItem.c(9):     \t</tr>\n
+buyItem.c(9):     \t\n
+buyItem.c(9):     \t\t<tr>\n
+buyItem.c(9):     \t\t\t<td><a href="/actions/Catalog.action?viewProduct=&amp;productId=FI-SW-01">FI-SW-01</
+buyItem.c(9):     a></td>\n
+buyItem.c(9):     \t\t\t<td>Angelfish</td>\n
+buyItem.c(9):     \t\t</tr>\n
+buyItem.c(9):     \t\n
+buyItem.c(9):     \t\t<tr>\n
+buyItem.c(9):     \t\t\t<td><a href="/actions/Catalog.action?viewProduct=&amp;productId=FI-SW-02">FI-SW-02</
+buyItem.c(9):     a></td>\n
+buyItem.c(9):     \t\t\t<td>Tiger Shark</td>\n
+buyItem.c(9):     \t\t</tr>\n
+buyItem.c(9):     \t\n
+buyItem.c(9):     \t\t<tr>\n
+buyItem.c(9):     \t\t\t<td><a href="/actions/Catalog.action?viewProduct=&amp;productId=FI-FW-01">FI-FW-01</
+buyItem.c(9):     a></td>\n
+buyItem.c(9):     \t\t\t<td>Koi</td>\n
+buyItem.c(9):     \t\t</tr>\n
+buyItem.c(9):     \t\n
+buyItem.c(9):     \t\t<tr>\n
+buyItem.c(9):     \t\t\t<td><a href="/actions/Catalog.action?viewProduct=&amp;productId=FI-FW-02">FI-FW-02</
+buyItem.c(9):     a></td>\n
+buyItem.c(9):     \t\t\t<td>Goldfish</td>\n
+buyItem.c(9):     \t\t</tr>\n
+buyItem.c(9):     \t\n
+buyItem.c(9):     </table>\n
+buyItem.c(9):     \n
+buyItem.c(9):     </div>\n
+buyItem.c(9):     \n
+buyItem.c(9):     \n
+buyItem.c(9):     </div>\n
+buyItem.c(9):     \n
+buyItem.c(9):     <div id="CTA">\n
+buyItem.c(9):     Elevate you load-testing with <a href="https://octoperf.com">OctoPerf</a>!\n
+buyItem.c(9):     </div>\n
+buyItem.c(9):     \n
+buyItem.c(9):     <div id="Footer">\n
+buyItem.c(9):     \n
+buyItem.c(9):     <div id="PoweredBy">\n
+buyItem.c(9):     &nbsp;&nbsp;Hosted by <a href="https://octoperf.com" target="_blank">https://octoperf.com<
+buyItem.c(9):     /a>&nbsp;|&nbsp;Powered by <a href="https://mybatis.org/" target="_blank">www.mybatis.org<
+buyItem.c(9):     /a>\n
+buyItem.c(9):     </div>\n
+buyItem.c(9):     \n
+buyItem.c(9):     <div id="Banner"></div>\n
+buyItem.c(9):     \n
+buyItem.c(9):     </div>\n
+buyItem.c(9):     \n
+buyItem.c(9):     </body>\n
+buyItem.c(9):     </html>\n
+buyItem.c(9):     \n
+buyItem.c(9):     \n
+buyItem.c(9):     \n
+buyItem.c(9): Resource "https://petstore.octoperf.com/css/jpetstore.css" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(9): Resource "https://petstore.octoperf.com/images/logo-topbar.svg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(9): Resource "https://petstore.octoperf.com/images/cart.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(9): Resource "https://petstore.octoperf.com/images/separator.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(9): Resource "https://petstore.octoperf.com/images/sm_fish.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(9): Resource "https://petstore.octoperf.com/images/sm_dogs.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(9): Resource "https://petstore.octoperf.com/images/sm_reptiles.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(9): Resource "https://petstore.octoperf.com/images/sm_cats.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(9): Resource "https://petstore.octoperf.com/images/sm_birds.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(9): web_url("Catalog.action;jsessionid=CFFD3CA7B7F6A08CEFCF64434DD36EDC") was successful, 3691 body bytes, 225 header bytes  	[MsgId: MMSG-26386]
+buyItem.c(18): Notify: Transaction "select type" ended with a "Pass" status (Duration: 0.3148 Wasted Time: 0.0105).
+buyItem.c(22): Notify: Transaction "select prod" started.
+buyItem.c(25): web_reg_save_param_regexp started  	[MsgId: MMSG-26355]
+buyItem.c(25): Registering web_reg_save_param_regexp was successful  	[MsgId: MMSG-26390]
+buyItem.c(33): web_link("FI-SW-01") started  	[MsgId: MMSG-26355]
+buyItem.c(33): Linking to "https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId=FI-SW-01", Target Frame=""  	[MsgId: MMSG-27994]
+buyItem.c(33): The request to server https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId=FI-SW-01" is done with headers:
+buyItem.c(33):     :method = GET
+buyItem.c(33):     :scheme = https
+buyItem.c(33):     :path = /actions/Catalog.action?viewProduct=&productId=FI-SW-01
+buyItem.c(33):     :authority = petstore.octoperf.com
+buyItem.c(33):     Referer = https://petstore.octoperf.com/actions/Catalog.action;jsessionid=15876293A007DA49
+buyItem.c(33):     1952CF25EA61D2A8?viewCategory=&categoryId=FISH
+buyItem.c(33):     Accept-Language = en-GB,en;q=0.9
+buyItem.c(33):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+buyItem.c(33):     ko) Chrome/113.0.0.0 Safari/537.36
+buyItem.c(33):     Accept-Encoding = gzip, deflate, br
+buyItem.c(33):     Accept = */*
+buyItem.c(33):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+buyItem.c(33): t=2689ms: 225-byte response headers for "https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId=FI-SW-01" (RelFrameId=1, Internal ID=20)
+buyItem.c(33):     HTTP/2.0 200\r\n
+buyItem.c(33):     Status: 200\r\n
+buyItem.c(33):     date: Tue, 09 Dec 2025 09:02:12 GMT\r\n
+buyItem.c(33):     content-type: text/html;charset=UTF-8\r\n
+buyItem.c(33):     content-length: 3869\r\n
+buyItem.c(33):     content-language: en-US\r\n
+buyItem.c(33):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+buyItem.c(33):     \r\n
+buyItem.c(33): t=2692ms: 3869-byte response body for "https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId=FI-SW-01" (RelFrameId=1, Internal ID=20)
+buyItem.c(33):     \n
+buyItem.c(33):     \n
+buyItem.c(33):     \n
+buyItem.c(33):     \n
+buyItem.c(33):     \n
+buyItem.c(33):     \n
+buyItem.c(33):     \n
+buyItem.c(33):     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"\n
+buyItem.c(33):     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">\n
+buyItem.c(33):     \n
+buyItem.c(33):     <html xmlns="http://www.w3.org/1999/xhtml">\n
+buyItem.c(33):     \n
+buyItem.c(33):     <head>\n
+buyItem.c(33):     <link rel="StyleSheet" href="../css/jpetstore.css" type="text/css"\n
+buyItem.c(33):     \tmedia="screen" />\n
+buyItem.c(33):     \n
+buyItem.c(33):     <meta name="generator"\n
+buyItem.c(33):     \tcontent="HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org" />\n
+buyItem.c(33):     <title>JPetStore Demo</title>\n
+buyItem.c(33):     <meta content="text/html; charset=windows-1252"\n
+buyItem.c(33):     \thttp-equiv="Content-Type" />\n
+buyItem.c(33):     <meta http-equiv="Cache-Control" content="max-age=0" />\n
+buyItem.c(33):     <meta http-equiv="Cache-Control" content="no-cache" />\n
+buyItem.c(33):     <meta http-equiv="expires" content="0" />\n
+buyItem.c(33):     <meta http-equiv="Expires" content="Tue, 01 Jan 1980 1:00:00 GMT" />\n
+buyItem.c(33):     <meta http-equiv="Pragma" content="no-cache" />\n
+buyItem.c(33):     </head>\n
+buyItem.c(33):     \n
+buyItem.c(33):     <body>\n
+buyItem.c(33):     \n
+buyItem.c(33):     <div id="Header">\n
+buyItem.c(33):     \n
+buyItem.c(33):     <div id="Logo">\n
+buyItem.c(33):     <div id="LogoContent">\n
+buyItem.c(33):     &nbsp;\n
+buyItem.c(33):     <a href="/actions/Catalog.action"><img src="../images/logo-topbar.svg" /></a></div>\n
+buyItem.c(33):     </div>\n
+buyItem.c(33):     \n
+buyItem.c(33):     <div id="Menu">\n
+buyItem.c(33):     <div id="MenuContent"><a href="/actions/Cart.action?viewCart="><img align="middle" name="i
+buyItem.c(33):     mg_cart" src="../images/cart.gif" /></a> <img align="middle" src="../images/separator.gif"
+buyItem.c(33):      /> \n
+buyItem.c(33):     \t<a href="/actions/Account.action?signonForm=">Sign In</a>\n
+buyItem.c(33):        <img align="middle" src="../images/separator.gif" /> <a\n
+buyItem.c(33):     \thref="../help.html">?</a></div>\n
+buyItem.c(33):     </div>\n
+buyItem.c(33):     \n
+buyItem.c(33):     <div id="Search">\n
+buyItem.c(33):     <div id="SearchContent"><form method="post" action="/actions/Catalog.action">\n
+buyItem.c(33):     \t<input size="14" name="keyword" type="text" />\n
+buyItem.c(33):     \t<input name="searchProducts" type="submit" value="Search" />\n
+buyItem.c(33):     <div style="display: none;"><input type="hidden" name="_sourcePage" value="cbFKbCRvuMz1Opt
+buyItem.c(33):     uZli5hpArcJCXpS9-mFvDppSP9hDbjWIjzitxM5DB0KVVoj8gq5jUQU74pKC1ciEveIqsxhK-m77cQQMvo6VWqmVrH
+buyItem.c(33):     Ag=" /><input type="hidden" name="__fp" value="pxSAEDSFXvcUbToPVxt7xnGY2O1q7aIaBOQMh6BVKLf
+buyItem.c(33):     Mmjq9y4Deg4diwJ57IbgN" /></div></form></div>\n
+buyItem.c(33):     </div>\n
+buyItem.c(33):     \n
+buyItem.c(33):     <div id="QuickLinks"><a href="/actions/Catalog.action?viewCategory=&amp;categoryId=FISH"><
+buyItem.c(33):     img src="../images/sm_fish.gif" /></a> <img src="../images/separator.gif" /> <a href="/act
+buyItem.c(33):     ions/Catalog.action?viewCategory=&amp;categoryId=DOGS"><img src="../images/sm_dogs.gif" />
+buyItem.c(33):     </a> <img src="../images/separator.gif" /> <a href="/actions/Catalog.action?viewCategory=&
+buyItem.c(33):     amp;categoryId=REPTILES"><img src="../images/sm_reptiles.gif" /></a> <img src="../images/s
+buyItem.c(33):     eparator.gif" /> <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=CATS"><img 
+buyItem.c(33):     src="../images/sm_cats.gif" /></a> <img src="../images/separator.gif" /> <a href="/actions
+buyItem.c(33):     /Catalog.action?viewCategory=&amp;categoryId=BIRDS"><img src="../images/sm_birds.gif" /></
+buyItem.c(33):     a></div>\n
+buyItem.c(33):     \n
+buyItem.c(33):     </div>\n
+buyItem.c(33):     \n
+buyItem.c(33):     <div id="Content">\n
+buyItem.c(33):     \n
+buyItem.c(33):     \n
+buyItem.c(33):     \n
+buyItem.c(33):     \n
+buyItem.c(33):     <div id="BackLink"><a href="/actions/Catalog.action?viewCategory=&amp;categoryId=FISH">Ret
+buyItem.c(33):     urn to FISH</a></div>\n
+buyItem.c(33):     \n
+buyItem.c(33):     <div id="Catalog">\n
+buyItem.c(33):     \n
+buyItem.c(33):     <h2>Angelfish</h2>\n
+buyItem.c(33):     \n
+buyItem.c(33):     <table>\n
+buyItem.c(33):     \t<tr>\n
+buyItem.c(33):     \t\t<th>Item ID</th>\n
+buyItem.c(33):     \t\t<th>Product ID</th>\n
+buyItem.c(33):     \t\t<th>Description</th>\n
+buyItem.c(33):     \t\t<th>List Price</th>\n
+buyItem.c(33):     \t\t<th>&nbsp;</th>\n
+buyItem.c(33):     \t</tr>\n
+buyItem.c(33):     \t\n
+buyItem.c(33):     \t\t<tr>\n
+buyItem.c(33):     \t\t\t<td><a href="/actions/Catalog.action?viewItem=&amp;itemId=EST-1">EST-1</a></td>\n
+buyItem.c(33):     \t\t\t<td>FI-SW-01</td>\n
+buyItem.c(33):     \t\t\t<td>Large  \n
+buyItem.c(33):     \t\t\t  Angelfish</td>\n
+buyItem.c(33):     \t\t\t<td>$16.50</td>\n
+buyItem.c(33):     \t\t\t<td><a href="/actions/Cart.action?addItemToCart=&amp;workingItemId=EST-1" class="But
+buyItem.c(33):     ton">Add to Cart</a></td>\n
+buyItem.c(33):     \t\t</tr>\n
+buyItem.c(33):     \t\n
+buyItem.c(33):     \t\t<tr>\n
+buyItem.c(33):     \t\t\t<td><a href="/actions/Catalog.action?viewItem=&amp;itemId=EST-2">EST-2</a></td>\n
+buyItem.c(33):     \t\t\t<td>FI-SW-01</td>\n
+buyItem.c(33):     \t\t\t<td>Small  \n
+buyItem.c(33):     \t\t\t  Angelfish</td>\n
+buyItem.c(33):     \t\t\t<td>$16.50</td>\n
+buyItem.c(33):     \t\t\t<td><a href="/actions/Cart.action?addItemToCart=&amp;workingItemId=EST-2" class="But
+buyItem.c(33):     ton">Add to Cart</a></td>\n
+buyItem.c(33):     \t\t</tr>\n
+buyItem.c(33):     \t\n
+buyItem.c(33):     \t<tr>\n
+buyItem.c(33):     \t\t<td>\n
+buyItem.c(33):     \t\t</td>\n
+buyItem.c(33):     \t</tr>\n
+buyItem.c(33):     </table>\n
+buyItem.c(33):     \n
+buyItem.c(33):     </div>\n
+buyItem.c(33):     \n
+buyItem.c(33):     \n
+buyItem.c(33):     </div>\n
+buyItem.c(33):     \n
+buyItem.c(33):     <div id="CTA">\n
+buyItem.c(33):     Elevate you load-testing with <a href="https://octoperf.com">OctoPerf</a>!\n
+buyItem.c(33):     </div>\n
+buyItem.c(33):     \n
+buyItem.c(33):     <div id="Footer">\n
+buyItem.c(33):     \n
+buyItem.c(33):     <div id="PoweredBy">\n
+buyItem.c(33):     &nbsp;&nbsp;Hosted by <a href="https://octoperf.com" target="_blank">https://octoperf.com<
+buyItem.c(33):     /a>&nbsp;|&nbsp;Powered by <a href="https://mybatis.org/" target="_blank">www.mybatis.org<
+buyItem.c(33):     /a>\n
+buyItem.c(33):     </div>\n
+buyItem.c(33):     \n
+buyItem.c(33):     <div id="Banner"></div>\n
+buyItem.c(33):     \n
+buyItem.c(33):     </div>\n
+buyItem.c(33):     \n
+buyItem.c(33):     </body>\n
+buyItem.c(33):     </html>\n
+buyItem.c(33):     \n
+buyItem.c(33):     \n
+buyItem.c(33):     \n
+buyItem.c(33):     \n
+buyItem.c(33):     \n
+buyItem.c(33):     \n
+buyItem.c(33): Resource "https://petstore.octoperf.com/css/jpetstore.css" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(33): Resource "https://petstore.octoperf.com/images/logo-topbar.svg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(33): Resource "https://petstore.octoperf.com/images/cart.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(33): Resource "https://petstore.octoperf.com/images/separator.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(33): Resource "https://petstore.octoperf.com/images/sm_fish.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(33): Resource "https://petstore.octoperf.com/images/sm_dogs.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(33): Resource "https://petstore.octoperf.com/images/sm_reptiles.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(33): Resource "https://petstore.octoperf.com/images/sm_cats.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(33): Resource "https://petstore.octoperf.com/images/sm_birds.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(33): Notify: Saving Parameter "Text = EST-1".
+buyItem.c(33): web_link("FI-SW-01") was successful, 3869 body bytes, 225 header bytes  	[MsgId: MMSG-26386]
+buyItem.c(38): Notify: Transaction "select prod" ended with a "Pass" status (Duration: 0.2517 Wasted Time: 0.0085).
+buyItem.c(42): Notify: Transaction "select item" started.
+buyItem.c(44): web_link("EST-1") started  	[MsgId: MMSG-26355]
+buyItem.c(44): Notify: Parameter Substitution: parameter "Text" =  "EST-1"
+buyItem.c(44): Linking to "https://petstore.octoperf.com/actions/Catalog.action?viewItem=&itemId=EST-1", Target Frame=""  	[MsgId: MMSG-27994]
+buyItem.c(44): The request to server https://petstore.octoperf.com/actions/Catalog.action?viewItem=&itemId=EST-1" is done with headers:
+buyItem.c(44):     :method = GET
+buyItem.c(44):     :scheme = https
+buyItem.c(44):     :path = /actions/Catalog.action?viewItem=&itemId=EST-1
+buyItem.c(44):     :authority = petstore.octoperf.com
+buyItem.c(44):     Referer = https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId=FI-S
+buyItem.c(44):     W-01
+buyItem.c(44):     Accept-Language = en-GB,en;q=0.9
+buyItem.c(44):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+buyItem.c(44):     ko) Chrome/113.0.0.0 Safari/537.36
+buyItem.c(44):     Accept-Encoding = gzip, deflate, br
+buyItem.c(44):     Accept = */*
+buyItem.c(44):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+buyItem.c(44): t=2956ms: 225-byte response headers for "https://petstore.octoperf.com/actions/Catalog.action?viewItem=&itemId=EST-1" (RelFrameId=1, Internal ID=21)
+buyItem.c(44):     HTTP/2.0 200\r\n
+buyItem.c(44):     Status: 200\r\n
+buyItem.c(44):     date: Tue, 09 Dec 2025 09:02:12 GMT\r\n
+buyItem.c(44):     content-type: text/html;charset=UTF-8\r\n
+buyItem.c(44):     content-length: 3567\r\n
+buyItem.c(44):     content-language: en-US\r\n
+buyItem.c(44):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+buyItem.c(44):     \r\n
+buyItem.c(44): t=2958ms: 3567-byte response body for "https://petstore.octoperf.com/actions/Catalog.action?viewItem=&itemId=EST-1" (RelFrameId=1, Internal ID=21)
+buyItem.c(44):     \n
+buyItem.c(44):     \n
+buyItem.c(44):     \n
+buyItem.c(44):     \n
+buyItem.c(44):     \n
+buyItem.c(44):     \n
+buyItem.c(44):     \n
+buyItem.c(44):     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"\n
+buyItem.c(44):     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">\n
+buyItem.c(44):     \n
+buyItem.c(44):     <html xmlns="http://www.w3.org/1999/xhtml">\n
+buyItem.c(44):     \n
+buyItem.c(44):     <head>\n
+buyItem.c(44):     <link rel="StyleSheet" href="../css/jpetstore.css" type="text/css"\n
+buyItem.c(44):     \tmedia="screen" />\n
+buyItem.c(44):     \n
+buyItem.c(44):     <meta name="generator"\n
+buyItem.c(44):     \tcontent="HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org" />\n
+buyItem.c(44):     <title>JPetStore Demo</title>\n
+buyItem.c(44):     <meta content="text/html; charset=windows-1252"\n
+buyItem.c(44):     \thttp-equiv="Content-Type" />\n
+buyItem.c(44):     <meta http-equiv="Cache-Control" content="max-age=0" />\n
+buyItem.c(44):     <meta http-equiv="Cache-Control" content="no-cache" />\n
+buyItem.c(44):     <meta http-equiv="expires" content="0" />\n
+buyItem.c(44):     <meta http-equiv="Expires" content="Tue, 01 Jan 1980 1:00:00 GMT" />\n
+buyItem.c(44):     <meta http-equiv="Pragma" content="no-cache" />\n
+buyItem.c(44):     </head>\n
+buyItem.c(44):     \n
+buyItem.c(44):     <body>\n
+buyItem.c(44):     \n
+buyItem.c(44):     <div id="Header">\n
+buyItem.c(44):     \n
+buyItem.c(44):     <div id="Logo">\n
+buyItem.c(44):     <div id="LogoContent">\n
+buyItem.c(44):     &nbsp;\n
+buyItem.c(44):     <a href="/actions/Catalog.action"><img src="../images/logo-topbar.svg" /></a></div>\n
+buyItem.c(44):     </div>\n
+buyItem.c(44):     \n
+buyItem.c(44):     <div id="Menu">\n
+buyItem.c(44):     <div id="MenuContent"><a href="/actions/Cart.action?viewCart="><img align="middle" name="i
+buyItem.c(44):     mg_cart" src="../images/cart.gif" /></a> <img align="middle" src="../images/separator.gif"
+buyItem.c(44):      /> \n
+buyItem.c(44):     \t<a href="/actions/Account.action?signonForm=">Sign In</a>\n
+buyItem.c(44):        <img align="middle" src="../images/separator.gif" /> <a\n
+buyItem.c(44):     \thref="../help.html">?</a></div>\n
+buyItem.c(44):     </div>\n
+buyItem.c(44):     \n
+buyItem.c(44):     <div id="Search">\n
+buyItem.c(44):     <div id="SearchContent"><form method="post" action="/actions/Catalog.action">\n
+buyItem.c(44):     \t<input size="14" name="keyword" type="text" />\n
+buyItem.c(44):     \t<input name="searchProducts" type="submit" value="Search" />\n
+buyItem.c(44):     <div style="display: none;"><input type="hidden" name="_sourcePage" value="yE9Zw3xRHZ75iI0
+buyItem.c(44):     zerO-Cznqd_8qCLLI9DghSgLOaJYUG22uIwPn6lxv4ONSGh4gIQr-c8uZRBVLqSOcqdGaeb46DpLnHcSd" /><inpu
+buyItem.c(44):     t type="hidden" name="__fp" value="2X6Hz5s2x3TWfo0OuQPwfoDEO9SUnlxzFFYGKX8I96Y3_UmrlGfi7wW
+buyItem.c(44):     BnWaevKSY" /></div></form></div>\n
+buyItem.c(44):     </div>\n
+buyItem.c(44):     \n
+buyItem.c(44):     <div id="QuickLinks"><a href="/actions/Catalog.action?viewCategory=&amp;categoryId=FISH"><
+buyItem.c(44):     img src="../images/sm_fish.gif" /></a> <img src="../images/separator.gif" /> <a href="/act
+buyItem.c(44):     ions/Catalog.action?viewCategory=&amp;categoryId=DOGS"><img src="../images/sm_dogs.gif" />
+buyItem.c(44):     </a> <img src="../images/separator.gif" /> <a href="/actions/Catalog.action?viewCategory=&
+buyItem.c(44):     amp;categoryId=REPTILES"><img src="../images/sm_reptiles.gif" /></a> <img src="../images/s
+buyItem.c(44):     eparator.gif" /> <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=CATS"><img 
+buyItem.c(44):     src="../images/sm_cats.gif" /></a> <img src="../images/separator.gif" /> <a href="/actions
+buyItem.c(44):     /Catalog.action?viewCategory=&amp;categoryId=BIRDS"><img src="../images/sm_birds.gif" /></
+buyItem.c(44):     a></div>\n
+buyItem.c(44):     \n
+buyItem.c(44):     </div>\n
+buyItem.c(44):     \n
+buyItem.c(44):     <div id="Content">\n
+buyItem.c(44):     \n
+buyItem.c(44):     \n
+buyItem.c(44):     <div id="BackLink"><a href="/actions/Catalog.action?viewProduct=&amp;productId=FI-SW-01">R
+buyItem.c(44):     eturn to FI-SW-01</a></div>\n
+buyItem.c(44):     \n
+buyItem.c(44):     <div id="Catalog">\n
+buyItem.c(44):     \n
+buyItem.c(44):     <table>\n
+buyItem.c(44):     \t<tr>\n
+buyItem.c(44):     \t\t<td><image src="../images/fish1.gif">Salt Water fish from Australia</td>\n
+buyItem.c(44):     \t</tr>\n
+buyItem.c(44):     \t<tr>\n
+buyItem.c(44):     \t\t<td><b> EST-1 </b></td>\n
+buyItem.c(44):     \t</tr>\n
+buyItem.c(44):     \t<tr>\n
+buyItem.c(44):     \t\t<td><b><font size="4"> Large\n
+buyItem.c(44):     \t\t \n
+buyItem.c(44):     \t\t \n
+buyItem.c(44):     \t\tAngelfish </font></b></td>\n
+buyItem.c(44):     \t</tr>\n
+buyItem.c(44):     \t<tr>\n
+buyItem.c(44):     \t\t<td>Angelfish</td>\n
+buyItem.c(44):     \t</tr>\n
+buyItem.c(44):     \t<tr>\n
+buyItem.c(44):     \t\t<td> \n
+buyItem.c(44):           \t6561 in stock.\n
+buyItem.c(44):     \t  </td>\n
+buyItem.c(44):     \t</tr>\n
+buyItem.c(44):     \t<tr>\n
+buyItem.c(44):     \t\t<td>$16.50</td>\n
+buyItem.c(44):     \t</tr>\n
+buyItem.c(44):     \n
+buyItem.c(44):     \t<tr>\n
+buyItem.c(44):     \t\t<td><a href="/actions/Cart.action?addItemToCart=&amp;workingItemId=EST-1" class="Butto
+buyItem.c(44):     n">Add to Cart</a></td>\n
+buyItem.c(44):     \t</tr>\n
+buyItem.c(44):     </table>\n
+buyItem.c(44):     \n
+buyItem.c(44):     </div>\n
+buyItem.c(44):     \n
+buyItem.c(44):     \n
+buyItem.c(44):     </div>\n
+buyItem.c(44):     \n
+buyItem.c(44):     <div id="CTA">\n
+buyItem.c(44):     Elevate you load-testing with <a href="https://octoperf.com">OctoPerf</a>!\n
+buyItem.c(44):     </div>\n
+buyItem.c(44):     \n
+buyItem.c(44):     <div id="Footer">\n
+buyItem.c(44):     \n
+buyItem.c(44):     <div id="PoweredBy">\n
+buyItem.c(44):     &nbsp;&nbsp;Hosted by <a href="https://octoperf.com" target="_blank">https://octoperf.com<
+buyItem.c(44):     /a>&nbsp;|&nbsp;Powered by <a href="https://mybatis.org/" target="_blank">www.mybatis.org<
+buyItem.c(44):     /a>\n
+buyItem.c(44):     </div>\n
+buyItem.c(44):     \n
+buyItem.c(44):     <div id="Banner"></div>\n
+buyItem.c(44):     \n
+buyItem.c(44):     </div>\n
+buyItem.c(44):     \n
+buyItem.c(44):     </body>\n
+buyItem.c(44):     </html>\n
+buyItem.c(44):     \n
+buyItem.c(44):     \n
+buyItem.c(44):     \n
+buyItem.c(44):     \n
+buyItem.c(44): Resource "https://petstore.octoperf.com/css/jpetstore.css" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(44): Resource "https://petstore.octoperf.com/images/logo-topbar.svg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(44): Resource "https://petstore.octoperf.com/images/cart.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(44): Resource "https://petstore.octoperf.com/images/separator.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(44): Resource "https://petstore.octoperf.com/images/sm_fish.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(44): Resource "https://petstore.octoperf.com/images/sm_dogs.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(44): Resource "https://petstore.octoperf.com/images/sm_reptiles.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(44): Resource "https://petstore.octoperf.com/images/sm_cats.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(44): Resource "https://petstore.octoperf.com/images/sm_birds.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+buyItem.c(44): Found resource "https://petstore.octoperf.com/images/fish1.gif" in HTML "https://petstore.octoperf.com/actions/Catalog.action?viewItem=&itemId=EST-1"  	[MsgId: MMSG-26659]
+buyItem.c(44): The request to server https://petstore.octoperf.com/images/fish1.gif" is done with headers:
+buyItem.c(44):     :method = GET
+buyItem.c(44):     :scheme = https
+buyItem.c(44):     :path = /images/fish1.gif
+buyItem.c(44):     :authority = petstore.octoperf.com
+buyItem.c(44):     Referer = https://petstore.octoperf.com/actions/Catalog.action?viewItem=&itemId=EST-1
+buyItem.c(44):     Accept-Language = en-GB,en;q=0.9
+buyItem.c(44):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+buyItem.c(44):     ko) Chrome/113.0.0.0 Safari/537.36
+buyItem.c(44):     Accept-Encoding = gzip, deflate, br
+buyItem.c(44):     Accept = */*
+buyItem.c(44):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+buyItem.c(44): t=3115ms: 286-byte response headers for "https://petstore.octoperf.com/images/fish1.gif" (RelFrameId=, Internal ID=22)
+buyItem.c(44):     HTTP/2.0 200\r\n
+buyItem.c(44):     Status: 200\r\n
+buyItem.c(44):     date: Tue, 09 Dec 2025 09:02:12 GMT\r\n
+buyItem.c(44):     content-type: image/gif\r\n
+buyItem.c(44):     content-length: 12638\r\n
+buyItem.c(44):     accept-ranges: bytes\r\n
+buyItem.c(44):     etag: W/"12638-1670877034000"\r\n
+buyItem.c(44):     last-modified: Mon, 12 Dec 2022 20:30:34 GMT\r\n
+buyItem.c(44):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+buyItem.c(44):     \r\n
+buyItem.c(44): t=3116ms: 3895-byte response body for "https://petstore.octoperf.com/images/fish1.gif" (RelFrameId=, Internal ID=22)
+buyItem.c(44): t=3117ms: 4087-byte response body for "https://petstore.octoperf.com/images/fish1.gif" (RelFrameId=, Internal ID=22)
+buyItem.c(44): t=3117ms: 9-byte response body for "https://petstore.octoperf.com/images/fish1.gif" (RelFrameId=, Internal ID=22)
+buyItem.c(44): t=3117ms: 4087-byte response body for "https://petstore.octoperf.com/images/fish1.gif" (RelFrameId=, Internal ID=22)
+buyItem.c(44): t=3117ms: 9-byte response body for "https://petstore.octoperf.com/images/fish1.gif" (RelFrameId=, Internal ID=22)
+buyItem.c(44): t=3117ms: 551-byte response body for "https://petstore.octoperf.com/images/fish1.gif" (RelFrameId=, Internal ID=22)
+buyItem.c(44): web_link("EST-1") was successful, 16205 body bytes, 511 header bytes  	[MsgId: MMSG-26386]
+buyItem.c(49): Notify: Transaction "select item" ended with a "Pass" status (Duration: 0.3796 Wasted Time: 0.0074).
+Ending action buyItem.
+Starting action addToCart.
+addToCart.c(4): Notify: Transaction "add to cart" started.
+addToCart.c(6): web_add_auto_header("Accept-Language") started  	[MsgId: MMSG-26355]
+addToCart.c(6): web_add_auto_header("Accept-Language") was successful  	[MsgId: MMSG-26392]
+addToCart.c(11): web_url("Cart.action") started  	[MsgId: MMSG-26355]
+addToCart.c(11): Notify: Parameter Substitution: parameter "Text" =  "EST-1"
+addToCart.c(11): Notify: Parameter Substitution: parameter "Text" =  "EST-1"
+addToCart.c(11): The request to server https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId=EST-1" is done with headers:
+addToCart.c(11):     :method = GET
+addToCart.c(11):     :scheme = https
+addToCart.c(11):     :path = /actions/Cart.action?addItemToCart=&workingItemId=EST-1
+addToCart.c(11):     :authority = petstore.octoperf.com
+addToCart.c(11):     Referer = https://petstore.octoperf.com/actions/Catalog.action?viewItem=&itemId=EST-1
+addToCart.c(11):     Accept-Language = en-GB,en;q=0.9
+addToCart.c(11):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+addToCart.c(11):     ko) Chrome/113.0.0.0 Safari/537.36
+addToCart.c(11):     Accept-Encoding = gzip, deflate, br
+addToCart.c(11):     Accept = */*
+addToCart.c(11):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+addToCart.c(11): t=3400ms: 225-byte response headers for "https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId=EST-1" (RelFrameId=1, Internal ID=23)
+addToCart.c(11):     HTTP/2.0 200\r\n
+addToCart.c(11):     Status: 200\r\n
+addToCart.c(11):     date: Tue, 09 Dec 2025 09:02:12 GMT\r\n
+addToCart.c(11):     content-type: text/html;charset=UTF-8\r\n
+addToCart.c(11):     content-length: 4426\r\n
+addToCart.c(11):     content-language: en-US\r\n
+addToCart.c(11):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+addToCart.c(11):     \r\n
+addToCart.c(11): t=3402ms: 3956-byte response body for "https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId=EST-1" (RelFrameId=1, Internal ID=23)
+addToCart.c(11):     \n
+addToCart.c(11):     \n
+addToCart.c(11):     \n
+addToCart.c(11):     \n
+addToCart.c(11):     \n
+addToCart.c(11):     \n
+addToCart.c(11):     \n
+addToCart.c(11):     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"\n
+addToCart.c(11):     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">\n
+addToCart.c(11):     \n
+addToCart.c(11):     <html xmlns="http://www.w3.org/1999/xhtml">\n
+addToCart.c(11):     \n
+addToCart.c(11):     <head>\n
+addToCart.c(11):     <link rel="StyleSheet" href="../css/jpetstore.css" type="text/css"\n
+addToCart.c(11):     \tmedia="screen" />\n
+addToCart.c(11):     \n
+addToCart.c(11):     <meta name="generator"\n
+addToCart.c(11):     \tcontent="HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org" />\n
+addToCart.c(11):     <title>JPetStore Demo</title>\n
+addToCart.c(11):     <meta content="text/html; charset=windows-1252"\n
+addToCart.c(11):     \thttp-equiv="Content-Type" />\n
+addToCart.c(11):     <meta http-equiv="Cache-Control" content="max-age=0" />\n
+addToCart.c(11):     <meta http-equiv="Cache-Control" content="no-cache" />\n
+addToCart.c(11):     <meta http-equiv="expires" content="0" />\n
+addToCart.c(11):     <meta http-equiv="Expires" content="Tue, 01 Jan 1980 1:00:00 GMT" />\n
+addToCart.c(11):     <meta http-equiv="Pragma" content="no-cache" />\n
+addToCart.c(11):     </head>\n
+addToCart.c(11):     \n
+addToCart.c(11):     <body>\n
+addToCart.c(11):     \n
+addToCart.c(11):     <div id="Header">\n
+addToCart.c(11):     \n
+addToCart.c(11):     <div id="Logo">\n
+addToCart.c(11):     <div id="LogoContent">\n
+addToCart.c(11):     &nbsp;\n
+addToCart.c(11):     <a href="/actions/Catalog.action"><img src="../images/logo-topbar.svg" /></a></div>\n
+addToCart.c(11):     </div>\n
+addToCart.c(11):     \n
+addToCart.c(11):     <div id="Menu">\n
+addToCart.c(11):     <div id="MenuContent"><a href="/actions/Cart.action?viewCart="><img align="middle" name="i
+addToCart.c(11):     mg_cart" src="../images/cart.gif" /></a> <img align="middle" src="../images/separator.gif"
+addToCart.c(11):      /> \n
+addToCart.c(11):     \t<a href="/actions/Account.action?signonForm=">Sign In</a>\n
+addToCart.c(11):        <img align="middle" src="../images/separator.gif" /> <a\n
+addToCart.c(11):     \thref="../help.html">?</a></div>\n
+addToCart.c(11):     </div>\n
+addToCart.c(11):     \n
+addToCart.c(11):     <div id="Search">\n
+addToCart.c(11):     <div id="SearchContent"><form method="post" action="/actions/Catalog.action">\n
+addToCart.c(11):     \t<input size="14" name="keyword" type="text" />\n
+addToCart.c(11):     \t<input name="searchProducts" type="submit" value="Search" />\n
+addToCart.c(11):     <div style="display: none;"><input type="hidden" name="_sourcePage" value="AgqVs1SQ27GFeIs
+addToCart.c(11):     lJpQWitqPjO6q494b0R9fXz31DXB7KJICM8eVSKLJQ1mLU6prZT28xHPb81Gg3Pjn2z4akaOlyd7at1eg" /><inpu
+addToCart.c(11):     t type="hidden" name="__fp" value="hogYBwNh3Zjr_1VOnxqnPgN-wRQtdlwA3x_fzbKsx0AZMWuenR9QHxJ
+addToCart.c(11):     gPnD9KTzJ" /></div></form></div>\n
+addToCart.c(11):     </div>\n
+addToCart.c(11):     \n
+addToCart.c(11):     <div id="QuickLinks"><a href="/actions/Catalog.action?viewCategory=&amp;categoryId=FISH"><
+addToCart.c(11):     img src="../images/sm_fish.gif" /></a> <img src="../images/separator.gif" /> <a href="/act
+addToCart.c(11):     ions/Catalog.action?viewCategory=&amp;categoryId=DOGS"><img src="../images/sm_dogs.gif" />
+addToCart.c(11):     </a> <img src="../images/separator.gif" /> <a href="/actions/Catalog.action?viewCategory=&
+addToCart.c(11):     amp;categoryId=REPTILES"><img src="../images/sm_reptiles.gif" /></a> <img src="../images/s
+addToCart.c(11):     eparator.gif" /> <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=CATS"><img 
+addToCart.c(11):     src="../images/sm_cats.gif" /></a> <img src="../images/separator.gif" /> <a href="/actions
+addToCart.c(11):     /Catalog.action?viewCategory=&amp;categoryId=BIRDS"><img src="../images/sm_birds.gif" /></
+addToCart.c(11):     a></div>\n
+addToCart.c(11):     \n
+addToCart.c(11):     </div>\n
+addToCart.c(11):     \n
+addToCart.c(11):     <div id="Content">\n
+addToCart.c(11):     \n
+addToCart.c(11):     \n
+addToCart.c(11):     <div id="BackLink"><a href="/actions/Catalog.action">Return to Main Menu</a></div>\n
+addToCart.c(11):     \n
+addToCart.c(11):     <div id="Catalog">\n
+addToCart.c(11):     \n
+addToCart.c(11):     <div id="Cart">\n
+addToCart.c(11):     \n
+addToCart.c(11):     <h2>Shopping Cart</h2>\n
+addToCart.c(11):     <form method="post" action="/actions/Cart.action">\n
+addToCart.c(11):     \t<table>\n
+addToCart.c(11):     \t\t<tr>\n
+addToCart.c(11):     \t\t\t<th><b>Item ID</b></th>\n
+addToCart.c(11):     \t\t\t<th><b>Product ID</b></th>\n
+addToCart.c(11):     \t\t\t<th><b>Description</b></th>\n
+addToCart.c(11):     \t\t\t<th><b>In Stock?</b></th>\n
+addToCart.c(11):     \t\t\t<th><b>Quantity</b></th>\n
+addToCart.c(11):     \t\t\t<th><b>List Price</b></th>\n
+addToCart.c(11):     \t\t\t<th><b>Total Cost</b></th>\n
+addToCart.c(11):     \t\t\t<th>&nbsp;</th>\n
+addToCart.c(11):     \t\t</tr>\n
+addToCart.c(11):     \n
+addToCart.c(11):     \t\t\n
+addToCart.c(11):     \n
+addToCart.c(11):     \t\t\n
+addToCart.c(11):     \t\t\t<tr>\n
+addToCart.c(11):     \t\t\t\t<td><a href="/actions/Catalog.action?viewItem=&amp;itemId=EST-1">EST-1</a></td>\n
+addToCart.c(11):     \t\t\t\t<td>FI-SW-01</td>\n
+addToCart.c(11):     \t\t\t\t<td>Large \n
+addToCart.c(11):     \t\t\t\t \n
+addToCart.c(11):     \t\t\t\t Angelfish</td>\n
+addToCart.c(11):     \t\t\t\t<td>true</td>\n
+addToCart.c(11):     \t\t\t\t<td><input size="3" name="EST-1" type="text" value="1" /></td>\n
+addToCart.c(11):     \t\t\t\t<td>$16.50</td>\n
+addToCart.c(11):     \t\t\t\t<td>$16.50</td>\n
+addToCart.c(11):     \t\t\t\t<td><a href="/actions/Cart.action?removeItemFromCart=&amp;workingItemId=EST-1" cla
+addToCart.c(11):     ss="Button">Remove</a></td>\n
+addToCart.c(11):     \t\t\t</tr>\n
+addToCart.c(11):     \t\t\n
+addToCart.c(11):     \t\t<tr>\n
+addToCart.c(11):     \t\t\t<td colspan="7">Sub Total: $16.50 <input name="updateCartQuantities" type="submit" v
+addToCart.c(11):     alue="Update Cart" /></td>\n
+addToCart.c(11):     \t\t\t<td>&nbsp;</td>\n
+addToCart.c(11):     \t\t</tr>\n
+addToCart.c(11):     \t</table>\n
+addToCart.c(11):     \n
+addToCart.c(11):     <div style="display: none;"><input type="hidden" name="_sourcePage" value="ap1gf9cPjFtQVmb
+addToCart.c(11):     uW0JqBQXCvA-AzGxl0T0OoMjza4E5QkZ08tvcDWU8WuVj47vbJ0iwb0LWgL-3IqrTn4PbJPRIzi7zJYkn" /><inpu
+addToCart.c(11):     t type="hidden" name="__fp" value="nmO9EhpuhN_QbxTuSSb41fOqK2vWv_uRHTmDwLKbKbyanneE-YfeJrH
+addToCart.c(11):     iqaDsSsTO" /></div></form> \n
+addToCart.c(11):     \t<a href="/actions/Order.action?newOrderForm=" class="Button">Proceed to Checkout</
+addToCart.c(11): Resource "https://petstore.octoperf.com/css/jpetstore.css" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(11): Resource "https://petstore.octoperf.com/images/logo-topbar.svg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(11): Resource "https://petstore.octoperf.com/images/cart.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(11): Resource "https://petstore.octoperf.com/images/separator.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(11): Resource "https://petstore.octoperf.com/images/sm_fish.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(11): Resource "https://petstore.octoperf.com/images/sm_dogs.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(11): Resource "https://petstore.octoperf.com/images/sm_reptiles.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(11): Resource "https://petstore.octoperf.com/images/sm_cats.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(11): Resource "https://petstore.octoperf.com/images/sm_birds.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(11): t=3410ms: 470-byte response body for "https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId=EST-1" (RelFrameId=1, Internal ID=23)
+addToCart.c(11):     a>\n
+addToCart.c(11):     </div>\n
+addToCart.c(11):     \n
+addToCart.c(11):     <div id="MyList">\n
+addToCart.c(11):       \n
+addToCart.c(11):     </div>\n
+addToCart.c(11):     \n
+addToCart.c(11):     <div id="Separator">&nbsp;</div>\n
+addToCart.c(11):     </div>\n
+addToCart.c(11):     \n
+addToCart.c(11):     \n
+addToCart.c(11):     </div>\n
+addToCart.c(11):     \n
+addToCart.c(11):     <div id="CTA">\n
+addToCart.c(11):     Elevate you load-testing with <a href="https://octoperf.com">OctoPerf</a>!\n
+addToCart.c(11):     </div>\n
+addToCart.c(11):     \n
+addToCart.c(11):     <div id="Footer">\n
+addToCart.c(11):     \n
+addToCart.c(11):     <div id="PoweredBy">\n
+addToCart.c(11):     &nbsp;&nbsp;Hosted by <a href="https://octoperf.com" target="_blank">https://octoperf.com<
+addToCart.c(11):     /a>&nbsp;|&nbsp;Powered by <a href="https://mybatis.org/" target="_blank">www.mybatis.org<
+addToCart.c(11):     /a>\n
+addToCart.c(11):     </div>\n
+addToCart.c(11):     \n
+addToCart.c(11):     <div id="Banner"></div>\n
+addToCart.c(11):     \n
+addToCart.c(11):     </div>\n
+addToCart.c(11):     \n
+addToCart.c(11):     </body>\n
+addToCart.c(11):     </html>\n
+addToCart.c(11):     \n
+addToCart.c(11): web_url("Cart.action") was successful, 4426 body bytes, 225 header bytes  	[MsgId: MMSG-26386]
+addToCart.c(20): Notify: Transaction "add to cart" ended with a "Pass" status (Duration: 0.2660 Wasted Time: 0.0068).
+addToCart.c(24): Notify: Transaction "checkout" started.
+addToCart.c(27): web_reg_save_param_attrib started  	[MsgId: MMSG-26355]
+addToCart.c(27): Registering web_reg_save_param_attrib was successful  	[MsgId: MMSG-26390]
+addToCart.c(38): web_reg_save_param_attrib started  	[MsgId: MMSG-26355]
+addToCart.c(38): Registering web_reg_save_param_attrib was successful  	[MsgId: MMSG-26390]
+addToCart.c(48): web_link("Proceed to Checkout") started  	[MsgId: MMSG-26355]
+addToCart.c(48): Linking to "https://petstore.octoperf.com/actions/Order.action?newOrderForm=", Target Frame=""  	[MsgId: MMSG-27994]
+addToCart.c(48): The request to server https://petstore.octoperf.com/actions/Order.action?newOrderForm=" is done with headers:
+addToCart.c(48):     :method = GET
+addToCart.c(48):     :scheme = https
+addToCart.c(48):     :path = /actions/Order.action?newOrderForm=
+addToCart.c(48):     :authority = petstore.octoperf.com
+addToCart.c(48):     Referer = https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId=E
+addToCart.c(48):     ST-1
+addToCart.c(48):     Accept-Language = en-GB,en;q=0.9
+addToCart.c(48):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+addToCart.c(48):     ko) Chrome/113.0.0.0 Safari/537.36
+addToCart.c(48):     Accept-Encoding = gzip, deflate, br
+addToCart.c(48):     Accept = */*
+addToCart.c(48):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+addToCart.c(48): t=3698ms: 225-byte response headers for "https://petstore.octoperf.com/actions/Order.action?newOrderForm=" (RelFrameId=1, Internal ID=24)
+addToCart.c(48):     HTTP/2.0 200\r\n
+addToCart.c(48):     Status: 200\r\n
+addToCart.c(48):     date: Tue, 09 Dec 2025 09:02:13 GMT\r\n
+addToCart.c(48):     content-type: text/html;charset=UTF-8\r\n
+addToCart.c(48):     content-length: 3985\r\n
+addToCart.c(48):     content-language: en-US\r\n
+addToCart.c(48):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+addToCart.c(48):     \r\n
+addToCart.c(48): t=3701ms: 3956-byte response body for "https://petstore.octoperf.com/actions/Order.action?newOrderForm=" (RelFrameId=1, Internal ID=24)
+addToCart.c(48):     \n
+addToCart.c(48):     \n
+addToCart.c(48):     \n
+addToCart.c(48):     \n
+addToCart.c(48):     \n
+addToCart.c(48):     \n
+addToCart.c(48):     \n
+addToCart.c(48):     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"\n
+addToCart.c(48):     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">\n
+addToCart.c(48):     \n
+addToCart.c(48):     <html xmlns="http://www.w3.org/1999/xhtml">\n
+addToCart.c(48):     \n
+addToCart.c(48):     <head>\n
+addToCart.c(48):     <link rel="StyleSheet" href="../css/jpetstore.css" type="text/css"\n
+addToCart.c(48):     \tmedia="screen" />\n
+addToCart.c(48):     \n
+addToCart.c(48):     <meta name="generator"\n
+addToCart.c(48):     \tcontent="HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org" />\n
+addToCart.c(48):     <title>JPetStore Demo</title>\n
+addToCart.c(48):     <meta content="text/html; charset=windows-1252"\n
+addToCart.c(48):     \thttp-equiv="Content-Type" />\n
+addToCart.c(48):     <meta http-equiv="Cache-Control" content="max-age=0" />\n
+addToCart.c(48):     <meta http-equiv="Cache-Control" content="no-cache" />\n
+addToCart.c(48):     <meta http-equiv="expires" content="0" />\n
+addToCart.c(48):     <meta http-equiv="Expires" content="Tue, 01 Jan 1980 1:00:00 GMT" />\n
+addToCart.c(48):     <meta http-equiv="Pragma" content="no-cache" />\n
+addToCart.c(48):     </head>\n
+addToCart.c(48):     \n
+addToCart.c(48):     <body>\n
+addToCart.c(48):     \n
+addToCart.c(48):     <div id="Header">\n
+addToCart.c(48):     \n
+addToCart.c(48):     <div id="Logo">\n
+addToCart.c(48):     <div id="LogoContent">\n
+addToCart.c(48):     &nbsp;\n
+addToCart.c(48):     <a href="/actions/Catalog.action"><img src="../images/logo-topbar.svg" /></a></div>\n
+addToCart.c(48):     </div>\n
+addToCart.c(48):     \n
+addToCart.c(48):     <div id="Menu">\n
+addToCart.c(48):     <div id="MenuContent"><a href="/actions/Cart.action?viewCart="><img align="middle" name="i
+addToCart.c(48):     mg_cart" src="../images/cart.gif" /></a> <img align="middle" src="../images/separator.gif"
+addToCart.c(48):      /> \n
+addToCart.c(48):     \t<a href="/actions/Account.action?signonForm=">Sign In</a>\n
+addToCart.c(48):        <img align="middle" src="../images/separator.gif" /> <a\n
+addToCart.c(48):     \thref="../help.html">?</a></div>\n
+addToCart.c(48):     </div>\n
+addToCart.c(48):     \n
+addToCart.c(48):     <div id="Search">\n
+addToCart.c(48):     <div id="SearchContent"><form method="post" action="/actions/Catalog.action">\n
+addToCart.c(48):     \t<input size="14" name="keyword" type="text" />\n
+addToCart.c(48):     \t<input name="searchProducts" type="submit" value="Search" />\n
+addToCart.c(48):     <div style="display: none;"><input type="hidden" name="_sourcePage" value="qhlEZMqbc-TORTo
+addToCart.c(48):     Aadh3dOG3kKuO3FV-klWs1RKtaQakf4OdnxWMidk7l93m3KTVmgOQX7_wm0T2YvmbUETq6QFurN5RGrJ3K9ttnCKX3
+addToCart.c(48):     z4=" /><input type="hidden" name="__fp" value="LgPeFPCvYLTsBd2AGXYikeRTnvw-DWS7WuHFspH0SoQ
+addToCart.c(48):     AIKvLmXiE_Sfp1zbWCiNe" /></div></form></div>\n
+addToCart.c(48):     </div>\n
+addToCart.c(48):     \n
+addToCart.c(48):     <div id="QuickLinks"><a href="/actions/Catalog.action?viewCategory=&amp;categoryId=FISH"><
+addToCart.c(48):     img src="../images/sm_fish.gif" /></a> <img src="../images/separator.gif" /> <a href="/act
+addToCart.c(48):     ions/Catalog.action?viewCategory=&amp;categoryId=DOGS"><img src="../images/sm_dogs.gif" />
+addToCart.c(48):     </a> <img src="../images/separator.gif" /> <a href="/actions/Catalog.action?viewCategory=&
+addToCart.c(48):     amp;categoryId=REPTILES"><img src="../images/sm_reptiles.gif" /></a> <img src="../images/s
+addToCart.c(48):     eparator.gif" /> <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=CATS"><img 
+addToCart.c(48):     src="../images/sm_cats.gif" /></a> <img src="../images/separator.gif" /> <a href="/actions
+addToCart.c(48):     /Catalog.action?viewCategory=&amp;categoryId=BIRDS"><img src="../images/sm_birds.gif" /></
+addToCart.c(48):     a></div>\n
+addToCart.c(48):     \n
+addToCart.c(48):     </div>\n
+addToCart.c(48):     \n
+addToCart.c(48):     <div id="Content"><ul class="messages"><li>You must sign on before attempting to check out
+addToCart.c(48):     .  Please sign on and try checking out again.</li></ul>\n
+addToCart.c(48):     \n
+addToCart.c(48):     \n
+addToCart.c(48):     <div id="Catalog"><form method="post" action="/actions/Account.action">\n
+addToCart.c(48):     \n
+addToCart.c(48):     \t<p>Please enter your username and password.</p>\n
+addToCart.c(48):     \t<p>Username:<input name="username" id="stripes-1347913623" type="text" /><script type="t
+addToCart.c(48):     ext/javascript">setTimeout(function(){try{var z=document.getElementById('stripes-134791362
+addToCart.c(48):     3');z.focus();z.select();}catch(e){}},1);</script> <br />\n
+addToCart.c(48):     \tPassword:<input name="password" type="password" value="j2ee" /></p>\n
+addToCart.c(48):     \t<input name="signon" type="submit" value="Login" />\n
+addToCart.c(48):     \n
+addToCart.c(48):     <div style="display: none;"><input type="hidden" name="_sourcePage" value="iKbRocw9hqtgJWN
+addToCart.c(48):     GGc2qAw_l3dSnJh3_8f7a5501Gt8NToutYoxOYnBsZr0I8p3yIHMjjur8ghflbCgmtMzuJYohp_HwTfO4_jYJtsWfJ
+addToCart.c(48):     hI=" /><input type="hidden" name="__fp" value="oB2Gf4ficrOOT9jkijwQexmUIn8Ku4uKqLbGsvITxMg
+addToCart.c(48):     ss6eixH-RYpll_rHalI6W" /></div></form> Need a user name and password? <a href="/actions/Ac
+addToCart.c(48):     count.action?newAccountForm=">Register Now!</a></div>\n
+addToCart.c(48):     \n
+addToCart.c(48):     \n
+addToCart.c(48):     </div>\n
+addToCart.c(48):     \n
+addToCart.c(48):     <div id="CTA">\n
+addToCart.c(48):     Elevate you load-testing with <a href="https://octoperf.com">OctoPerf</a>!\n
+addToCart.c(48):     </div>\n
+addToCart.c(48):     \n
+addToCart.c(48):     <div id="Footer">\n
+addToCart.c(48):     \n
+addToCart.c(48):     <div id="PoweredBy">\n
+addToCart.c(48):     &nbsp;&nbsp;Hosted by <a href="https://octoperf.com" target="_blank">https://octoperf.com<
+addToCart.c(48):     /a>&nbsp;|&nbsp;Powered by <a href="https://mybatis.org/" target="_blank">www.mybatis.org<
+addToCart.c(48):     /a>\n
+addToCart.c(48):     </div>\n
+addToCart.c(48):     \n
+addToCart.c(48):     <div id="Banner"></div
+addToCart.c(48): Resource "https://petstore.octoperf.com/css/jpetstore.css" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(48): Resource "https://petstore.octoperf.com/images/logo-topbar.svg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(48): Resource "https://petstore.octoperf.com/images/cart.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(48): Resource "https://petstore.octoperf.com/images/separator.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(48): Resource "https://petstore.octoperf.com/images/sm_fish.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(48): Resource "https://petstore.octoperf.com/images/sm_dogs.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(48): Resource "https://petstore.octoperf.com/images/sm_reptiles.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(48): Resource "https://petstore.octoperf.com/images/sm_cats.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(48): Resource "https://petstore.octoperf.com/images/sm_birds.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+addToCart.c(48): t=3708ms: 29-byte response body for "https://petstore.octoperf.com/actions/Order.action?newOrderForm=" (RelFrameId=1, Internal ID=24)
+addToCart.c(48):     >\n
+addToCart.c(48):     \n
+addToCart.c(48):     </div>\n
+addToCart.c(48):     \n
+addToCart.c(48):     </body>\n
+addToCart.c(48):     </html>\n
+addToCart.c(48):     \n
+addToCart.c(48):     \n
+addToCart.c(48): Notify: Saving Parameter "_sourcePage = qhlEZMqbc-TORToAadh3dOG3kKuO3FV-klWs1RKtaQakf4OdnxWMidk7l93m3KTVmgOQX7_wm0T2YvmbUETq6QFurN5RGrJ3K9ttnCKX3z4=".
+addToCart.c(48): Notify: Saving Parameter "__fp = LgPeFPCvYLTsBd2AGXYikeRTnvw-DWS7WuHFspH0SoQAIKvLmXiE_Sfp1zbWCiNe".
+addToCart.c(48): web_link("Proceed to Checkout") was successful, 3985 body bytes, 225 header bytes  	[MsgId: MMSG-26386]
+addToCart.c(53): Notify: Transaction "checkout" ended with a "Pass" status (Duration: 0.2700 Wasted Time: 0.0092).
+Ending action addToCart.
+Starting action Login.
+Login.c(4): Notify: Transaction "login" started.
+Login.c(6): web_add_header("Accept-Language") started  	[MsgId: MMSG-26355]
+Login.c(6): web_add_header("Accept-Language") was successful  	[MsgId: MMSG-26392]
+Login.c(9): web_submit_data("Account.action") started  	[MsgId: MMSG-26355]
+Login.c(9): Notify: Parameter Substitution: parameter "_sourcePage" =  "qhlEZMqbc-TORToAadh3dOG3kKuO3FV-klWs1RKtaQakf4OdnxWMidk7l93m3KTVmgOQX7_wm0T2YvmbUETq6QFurN5RGrJ3K9ttnCKX3z4="
+Login.c(9): Notify: Parameter Substitution: parameter "__fp" =  "LgPeFPCvYLTsBd2AGXYikeRTnvw-DWS7WuHFspH0SoQAIKvLmXiE_Sfp1zbWCiNe"
+Login.c(9): The request to server https://petstore.octoperf.com/actions/Account.action" is done with headers:
+Login.c(9):     :method = POST
+Login.c(9):     :scheme = https
+Login.c(9):     :path = /actions/Account.action
+Login.c(9):     :authority = petstore.octoperf.com
+Login.c(9):     Content-Type = application/x-www-form-urlencoded
+Login.c(9):     Referer = https://petstore.octoperf.com/actions/Order.action?newOrderForm=
+Login.c(9):     Accept-Language = en-GB,en;q=0.9
+Login.c(9):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+Login.c(9):     ko) Chrome/113.0.0.0 Safari/537.36
+Login.c(9):     Accept-Encoding = gzip, deflate, br
+Login.c(9):     Accept = */*
+Login.c(9):     content-length = 242
+Login.c(9):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+Login.c(9): t=4040ms: 218-byte response headers for "https://petstore.octoperf.com/actions/Account.action" (RelFrameId=1, Internal ID=25)
+Login.c(9):     HTTP/2.0 302\r\n
+Login.c(9):     Status: 302\r\n
+Login.c(9):     date: Tue, 09 Dec 2025 09:02:13 GMT\r\n
+Login.c(9):     content-length: 0\r\n
+Login.c(9):     location: /actions/Catalog.action\r\n
+Login.c(9):     content-language: en-US\r\n
+Login.c(9):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+Login.c(9):     \r\n
+Login.c(9): Redirecting "https://petstore.octoperf.com/actions/Account.action" (redirection depth is 0)  	[MsgId: MMSG-26694]
+Login.c(9): To location "https://petstore.octoperf.com/actions/Catalog.action"  	[MsgId: MMSG-26693]
+Login.c(9): The request to server https://petstore.octoperf.com/actions/Catalog.action" is done with headers:
+Login.c(9):     :method = GET
+Login.c(9):     :scheme = https
+Login.c(9):     :path = /actions/Catalog.action
+Login.c(9):     :authority = petstore.octoperf.com
+Login.c(9):     Referer = https://petstore.octoperf.com/actions/Order.action?newOrderForm=
+Login.c(9):     Accept-Language = en-GB,en;q=0.9
+Login.c(9):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+Login.c(9):     ko) Chrome/113.0.0.0 Safari/537.36
+Login.c(9):     Accept-Encoding = gzip, deflate, br
+Login.c(9):     Accept = */*
+Login.c(9):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+Login.c(9): t=4189ms: 225-byte response headers for "https://petstore.octoperf.com/actions/Catalog.action" (RelFrameId=1, Internal ID=26)
+Login.c(9):     HTTP/2.0 200\r\n
+Login.c(9):     Status: 200\r\n
+Login.c(9):     date: Tue, 09 Dec 2025 09:02:13 GMT\r\n
+Login.c(9):     content-type: text/html;charset=UTF-8\r\n
+Login.c(9):     content-length: 4906\r\n
+Login.c(9):     content-language: en-US\r\n
+Login.c(9):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+Login.c(9):     \r\n
+Login.c(9): t=4192ms: 3956-byte response body for "https://petstore.octoperf.com/actions/Catalog.action" (RelFrameId=1, Internal ID=26)
+Login.c(9):     \n
+Login.c(9):     \n
+Login.c(9):     \n
+Login.c(9):     \n
+Login.c(9):     \n
+Login.c(9):     \n
+Login.c(9):     \n
+Login.c(9):     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"\n
+Login.c(9):     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">\n
+Login.c(9):     \n
+Login.c(9):     <html xmlns="http://www.w3.org/1999/xhtml">\n
+Login.c(9):     \n
+Login.c(9):     <head>\n
+Login.c(9):     <link rel="StyleSheet" href="../css/jpetstore.css" type="text/css"\n
+Login.c(9):     \tmedia="screen" />\n
+Login.c(9):     \n
+Login.c(9):     <meta name="generator"\n
+Login.c(9):     \tcontent="HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org" />\n
+Login.c(9):     <title>JPetStore Demo</title>\n
+Login.c(9):     <meta content="text/html; charset=windows-1252"\n
+Login.c(9):     \thttp-equiv="Content-Type" />\n
+Login.c(9):     <meta http-equiv="Cache-Control" content="max-age=0" />\n
+Login.c(9):     <meta http-equiv="Cache-Control" content="no-cache" />\n
+Login.c(9):     <meta http-equiv="expires" content="0" />\n
+Login.c(9):     <meta http-equiv="Expires" content="Tue, 01 Jan 1980 1:00:00 GMT" />\n
+Login.c(9):     <meta http-equiv="Pragma" content="no-cache" />\n
+Login.c(9):     </head>\n
+Login.c(9):     \n
+Login.c(9):     <body>\n
+Login.c(9):     \n
+Login.c(9):     <div id="Header">\n
+Login.c(9):     \n
+Login.c(9):     <div id="Logo">\n
+Login.c(9):     <div id="LogoContent">\n
+Login.c(9):     &nbsp;\n
+Login.c(9):     <a href="/actions/Catalog.action"><img src="../images/logo-topbar.svg" /></a></div>\n
+Login.c(9):     </div>\n
+Login.c(9):     \n
+Login.c(9):     <div id="Menu">\n
+Login.c(9):     <div id="MenuContent"><a href="/actions/Cart.action?viewCart="><img align="middle" name="i
+Login.c(9):     mg_cart" src="../images/cart.gif" /></a> <img align="middle" src="../images/separator.gif"
+Login.c(9):      />  \n
+Login.c(9):     \t\n
+Login.c(9):      \n
+Login.c(9):     \t\n
+Login.c(9):     \t\t<a href="/actions/Account.action?signoff=">Sign Out</a>\n
+Login.c(9):     \t\t<img align="middle" src="../images/separator.gif" />\n
+Login.c(9):     \t\t<a href="/actions/Account.action?editAccountForm=">My Account</a>\n
+Login.c(9):     \t\n
+Login.c(9):      <img align="middle" src="../images/separator.gif" /> <a\n
+Login.c(9):     \thref="../help.html">?</a></div>\n
+Login.c(9):     </div>\n
+Login.c(9):     \n
+Login.c(9):     <div id="Search">\n
+Login.c(9):     <div id="SearchContent"><form method="post" action="/actions/Catalog.action">\n
+Login.c(9):     \t<input size="14" name="keyword" type="text" />\n
+Login.c(9):     \t<input name="searchProducts" type="submit" value="Search" />\n
+Login.c(9):     <div style="display: none;"><input type="hidden" name="_sourcePage" value="n5orlPi8ltNi7gM
+Login.c(9):     fh7IvY-6I5LnVPF8MiNro7pOe80HGtd2g7qWzaJU0-uQfyP6-qzzH53rEnXfyJ7y8FrUH7D1DQz7eVfVj" /><inpu
+Login.c(9):     t type="hidden" name="__fp" value="mQvWXNj3MfDaQEAUqvqt1bTGbgjCJvxJ0Ki7XH7qUsrT7dgwwMt_fez
+Login.c(9):     iQAxtRNQt" /></div></form></div>\n
+Login.c(9):     </div>\n
+Login.c(9):     \n
+Login.c(9):     <div id="QuickLinks"><a href="/actions/Catalog.action?viewCategory=&amp;categoryId=FISH"><
+Login.c(9):     img src="../images/sm_fish.gif" /></a> <img src="../images/separator.gif" /> <a href="/act
+Login.c(9):     ions/Catalog.action?viewCategory=&amp;categoryId=DOGS"><img src="../images/sm_dogs.gif" />
+Login.c(9):     </a> <img src="../images/separator.gif" /> <a href="/actions/Catalog.action?viewCategory=&
+Login.c(9):     amp;categoryId=REPTILES"><img src="../images/sm_reptiles.gif" /></a> <img src="../images/s
+Login.c(9):     eparator.gif" /> <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=CATS"><img 
+Login.c(9):     src="../images/sm_cats.gif" /></a> <img src="../images/separator.gif" /> <a href="/actions
+Login.c(9):     /Catalog.action?viewCategory=&amp;categoryId=BIRDS"><img src="../images/sm_birds.gif" /></
+Login.c(9):     a></div>\n
+Login.c(9):     \n
+Login.c(9):     </div>\n
+Login.c(9):     \n
+Login.c(9):     <div id="Content">\n
+Login.c(9):     \n
+Login.c(9):     \n
+Login.c(9):     <div id="Welcome">\n
+Login.c(9):     <div id="WelcomeContent">\n
+Login.c(9):     \t\n
+Login.c(9):             Welcome Nihal!\n
+Login.c(9):           \n
+Login.c(9):     </div>\n
+Login.c(9):     </div>\n
+Login.c(9):     \n
+Login.c(9):     <div id="Main">\n
+Login.c(9):     <div id="Sidebar">\n
+Login.c(9):     <div id="SidebarContent"><a href="/actions/Catalog.action?viewCategory=&amp;categoryId=FIS
+Login.c(9):     H"><img src="../images/fish_icon.gif" /></a> <br />\n
+Login.c(9):     Saltwater, Freshwater <br />\n
+Login.c(9):     <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=DOGS"><img src="../images/do
+Login.c(9):     gs_icon.gif" /></a> <br />\n
+Login.c(9):     Various Breeds <br />\n
+Login.c(9):     <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=CATS"><img src="../images/ca
+Login.c(9):     ts_icon.gif" /></a> <br />\n
+Login.c(9):     Various Breeds, Exotic Varieties <br />\n
+Login.c(9):     <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=REPTILES"><img src="../image
+Login.c(9):     s/reptiles_icon.gif" /></a> <br />\n
+Login.c(9):     Lizards, Turtles, Snakes <br />\n
+Login.c(9):     <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=BIRDS"><img src="../images/b
+Login.c(9):     irds_icon.gif" /></a> <br />\n
+Login.c(9):     Exotic Varieties</div>\n
+Login.c(9):     </div>\n
+Login.c(9):     \n
+Login.c(9):     <div id="MainImage">\n
+Login.c(9):     <div id="MainImageContent">\n
+Login.c(9):       <map name="estoremap">\n
+Login.c(9):     \t<area alt="Birds" coords="72,2,280,250"\n
+Login.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=BIRDS" shape="RECT" />\n
+Login.c(9):     \t<area alt="Fish" coords="2,180,72,250"\n
+Login.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=FISH" shape="RECT" />\n
+Login.c(9):     \t<area alt="Dogs" coords="60,250,130,320"\n
+Login.c(9):     \t\thref="Catalog.action?viewCa
+Login.c(9): Resource "https://petstore.octoperf.com/css/jpetstore.css" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(9): Resource "https://petstore.octoperf.com/images/logo-topbar.svg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(9): Resource "https://petstore.octoperf.com/images/cart.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(9): Resource "https://petstore.octoperf.com/images/separator.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(9): Resource "https://petstore.octoperf.com/images/sm_fish.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(9): Resource "https://petstore.octoperf.com/images/sm_dogs.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(9): Resource "https://petstore.octoperf.com/images/sm_reptiles.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(9): Resource "https://petstore.octoperf.com/images/sm_cats.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(9): Resource "https://petstore.octoperf.com/images/sm_birds.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(9): Resource "https://petstore.octoperf.com/images/fish_icon.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(9): Resource "https://petstore.octoperf.com/images/dogs_icon.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(9): Resource "https://petstore.octoperf.com/images/cats_icon.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(9): Resource "https://petstore.octoperf.com/images/reptiles_icon.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(9): Resource "https://petstore.octoperf.com/images/birds_icon.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(9): t=4204ms: 950-byte response body for "https://petstore.octoperf.com/actions/Catalog.action" (RelFrameId=1, Internal ID=26)
+Login.c(9):     tegory=&categoryId=DOGS" shape="RECT" />\n
+Login.c(9):     \t<area alt="Reptiles" coords="140,270,210,340"\n
+Login.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=REPTILES" shape="RECT" />\n
+Login.c(9):     \t<area alt="Cats" coords="225,240,295,310"\n
+Login.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=CATS" shape="RECT" />\n
+Login.c(9):     \t<area alt="Birds" coords="280,180,350,250"\n
+Login.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=BIRDS" shape="RECT" />\n
+Login.c(9):       </map>\n
+Login.c(9):       <img height="355" src="../images/splash.gif" align="middle"\n
+Login.c(9):     \tusemap="#estoremap" width="350" /></div>\n
+Login.c(9):     </div>\n
+Login.c(9):     \n
+Login.c(9):     <div id="Separator">&nbsp;</div>\n
+Login.c(9):     </div>\n
+Login.c(9):     \n
+Login.c(9):     \n
+Login.c(9):     </div>\n
+Login.c(9):     \n
+Login.c(9):     <div id="CTA">\n
+Login.c(9):     Elevate you load-testing with <a href="https://octoperf.com">OctoPerf</a>!\n
+Login.c(9):     </div>\n
+Login.c(9):     \n
+Login.c(9):     <div id="Footer">\n
+Login.c(9):     \n
+Login.c(9):     <div id="PoweredBy">\n
+Login.c(9):     &nbsp;&nbsp;Hosted by <a href="https://octoperf.com" target="_blank">https://octoperf.com<
+Login.c(9):     /a>&nbsp;|&nbsp;Powered by <a href="https://mybatis.org/" target="_blank">www.mybatis.org<
+Login.c(9):     /a>\n
+Login.c(9):     </div>\n
+Login.c(9):     \n
+Login.c(9):     <div id="Banner">\n
+Login.c(9):     \t\n
+Login.c(9):     \t\t\n
+Login.c(9):     \t\n
+Login.c(9):     </div>\n
+Login.c(9):     \n
+Login.c(9):     </div>\n
+Login.c(9):     \n
+Login.c(9):     </body>\n
+Login.c(9):     </html>\n
+Login.c(9):     \n
+Login.c(9):     \n
+Login.c(9): Resource "https://petstore.octoperf.com/images/splash.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(9): web_submit_data("Account.action") was successful, 4906 body bytes, 443 header bytes  	[MsgId: MMSG-26386]
+Login.c(24): Notify: Transaction "login" ended with a "Pass" status (Duration: 0.4558 Wasted Time: 0.0062).
+Ending action Login.
+Starting action Logout.
+Logout.c(4): Notify: Transaction "sign out" started.
+Logout.c(6): web_add_header("Accept-Language") started  	[MsgId: MMSG-26355]
+Logout.c(6): web_add_header("Accept-Language") was successful  	[MsgId: MMSG-26392]
+Logout.c(9): web_url("Account.action_2") started  	[MsgId: MMSG-26355]
+Logout.c(9): The request to server https://petstore.octoperf.com/actions/Account.action?signoff=" is done with headers:
+Logout.c(9):     :method = GET
+Logout.c(9):     :scheme = https
+Logout.c(9):     :path = /actions/Account.action?signoff=
+Logout.c(9):     :authority = petstore.octoperf.com
+Logout.c(9):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+Logout.c(9):     Accept-Language = en-GB,en;q=0.9
+Logout.c(9):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+Logout.c(9):     ko) Chrome/113.0.0.0 Safari/537.36
+Logout.c(9):     Accept-Encoding = gzip, deflate, br
+Logout.c(9):     Accept = */*
+Logout.c(9):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+Logout.c(9): t=4472ms: 218-byte response headers for "https://petstore.octoperf.com/actions/Account.action?signoff=" (RelFrameId=1, Internal ID=27)
+Logout.c(9):     HTTP/2.0 302\r\n
+Logout.c(9):     Status: 302\r\n
+Logout.c(9):     date: Tue, 09 Dec 2025 09:02:13 GMT\r\n
+Logout.c(9):     content-length: 0\r\n
+Logout.c(9):     location: /actions/Catalog.action\r\n
+Logout.c(9):     content-language: en-US\r\n
+Logout.c(9):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+Logout.c(9):     \r\n
+Logout.c(9): Redirecting "https://petstore.octoperf.com/actions/Account.action?signoff=" (redirection depth is 0)  	[MsgId: MMSG-26694]
+Logout.c(9): To location "https://petstore.octoperf.com/actions/Catalog.action"  	[MsgId: MMSG-26693]
+Logout.c(9): The request to server https://petstore.octoperf.com/actions/Catalog.action" is done with headers:
+Logout.c(9):     :method = GET
+Logout.c(9):     :scheme = https
+Logout.c(9):     :path = /actions/Catalog.action
+Logout.c(9):     :authority = petstore.octoperf.com
+Logout.c(9):     Referer = https://petstore.octoperf.com/actions/Catalog.action
+Logout.c(9):     Accept-Language = en-GB,en;q=0.9
+Logout.c(9):     User-Agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gec
+Logout.c(9):     ko) Chrome/113.0.0.0 Safari/537.36
+Logout.c(9):     Accept-Encoding = gzip, deflate, br
+Logout.c(9):     Accept = */*
+Logout.c(9):     cookie = JSESSIONID=15876293A007DA491952CF25EA61D2A8
+Logout.c(9): t=4622ms: 300-byte response headers for "https://petstore.octoperf.com/actions/Catalog.action" (RelFrameId=1, Internal ID=28)
+Logout.c(9):     HTTP/2.0 200\r\n
+Logout.c(9):     Status: 200\r\n
+Logout.c(9):     date: Tue, 09 Dec 2025 09:02:14 GMT\r\n
+Logout.c(9):     content-type: text/html;charset=UTF-8\r\n
+Logout.c(9):     content-length: 4736\r\n
+Logout.c(9):     set-cookie: JSESSIONID=FBCF477A430BE32C73FB83BEF810D585; Path=/; HttpOnly\r\n
+Logout.c(9):     content-language: en-US\r\n
+Logout.c(9):     strict-transport-security: max-age=31536000; includeSubDomains; preload\r\n
+Logout.c(9):     \r\n
+Logout.c(9): t=4627ms: 3881-byte response body for "https://petstore.octoperf.com/actions/Catalog.action" (RelFrameId=1, Internal ID=28)
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9):     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"\n
+Logout.c(9):     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">\n
+Logout.c(9):     \n
+Logout.c(9):     <html xmlns="http://www.w3.org/1999/xhtml">\n
+Logout.c(9):     \n
+Logout.c(9):     <head>\n
+Logout.c(9):     <link rel="StyleSheet" href="../css/jpetstore.css" type="text/css"\n
+Logout.c(9):     \tmedia="screen" />\n
+Logout.c(9):     \n
+Logout.c(9):     <meta name="generator"\n
+Logout.c(9):     \tcontent="HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org" />\n
+Logout.c(9):     <title>JPetStore Demo</title>\n
+Logout.c(9):     <meta content="text/html; charset=windows-1252"\n
+Logout.c(9):     \thttp-equiv="Content-Type" />\n
+Logout.c(9):     <meta http-equiv="Cache-Control" content="max-age=0" />\n
+Logout.c(9):     <meta http-equiv="Cache-Control" content="no-cache" />\n
+Logout.c(9):     <meta http-equiv="expires" content="0" />\n
+Logout.c(9):     <meta http-equiv="Expires" content="Tue, 01 Jan 1980 1:00:00 GMT" />\n
+Logout.c(9):     <meta http-equiv="Pragma" content="no-cache" />\n
+Logout.c(9):     </head>\n
+Logout.c(9):     \n
+Logout.c(9):     <body>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Header">\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Logo">\n
+Logout.c(9):     <div id="LogoContent">\n
+Logout.c(9):     &nbsp;\n
+Logout.c(9):     <a href="/actions/Catalog.action"><img src="../images/logo-topbar.svg" /></a></div>\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Menu">\n
+Logout.c(9):     <div id="MenuContent"><a href="/actions/Cart.action?viewCart="><img align="middle" name="i
+Logout.c(9):     mg_cart" src="../images/cart.gif" /></a> <img align="middle" src="../images/separator.gif"
+Logout.c(9):      /> \n
+Logout.c(9):     \t<a href="/actions/Account.action?signonForm=">Sign In</a>\n
+Logout.c(9):        <img align="middle" src="../images/separator.gif" /> <a\n
+Logout.c(9):     \thref="../help.html">?</a></div>\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Search">\n
+Logout.c(9):     <div id="SearchContent"><form method="post" action="/actions/Catalog.action">\n
+Logout.c(9):     \t<input size="14" name="keyword" type="text" />\n
+Logout.c(9):     \t<input name="searchProducts" type="submit" value="Search" />\n
+Logout.c(9):     <div style="display: none;"><input type="hidden" name="_sourcePage" value="IzIuFprN5yWpxp-
+Logout.c(9):     Grkc183wfh5kZEyY-T9R5bN0uBIJ4yTsqJUSSmZ1zrrGMxdq-VUGQ_uWhp6lIhJAHJt0HEVOfeE-HIjel" /><inpu
+Logout.c(9):     t type="hidden" name="__fp" value="2QBtdcUIFQUKJhi8_ESJTuQI3nILE6bTLpgacMhQ43A4GGwpyCFrLoz
+Logout.c(9):     jvlsNppVq" /></div></form></div>\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="QuickLinks"><a href="/actions/Catalog.action?viewCategory=&amp;categoryId=FISH"><
+Logout.c(9):     img src="../images/sm_fish.gif" /></a> <img src="../images/separator.gif" /> <a href="/act
+Logout.c(9):     ions/Catalog.action?viewCategory=&amp;categoryId=DOGS"><img src="../images/sm_dogs.gif" />
+Logout.c(9):     </a> <img src="../images/separator.gif" /> <a href="/actions/Catalog.action?viewCategory=&
+Logout.c(9):     amp;categoryId=REPTILES"><img src="../images/sm_reptiles.gif" /></a> <img src="../images/s
+Logout.c(9):     eparator.gif" /> <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=CATS"><img 
+Logout.c(9):     src="../images/sm_cats.gif" /></a> <img src="../images/separator.gif" /> <a href="/actions
+Logout.c(9):     /Catalog.action?viewCategory=&amp;categoryId=BIRDS"><img src="../images/sm_birds.gif" /></
+Logout.c(9):     a></div>\n
+Logout.c(9):     \n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Content">\n
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Welcome">\n
+Logout.c(9):     <div id="WelcomeContent"></div>\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Main">\n
+Logout.c(9):     <div id="Sidebar">\n
+Logout.c(9):     <div id="SidebarContent"><a href="/actions/Catalog.action?viewCategory=&amp;categoryId=FIS
+Logout.c(9):     H"><img src="../images/fish_icon.gif" /></a> <br />\n
+Logout.c(9):     Saltwater, Freshwater <br />\n
+Logout.c(9):     <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=DOGS"><img src="../images/do
+Logout.c(9):     gs_icon.gif" /></a> <br />\n
+Logout.c(9):     Various Breeds <br />\n
+Logout.c(9):     <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=CATS"><img src="../images/ca
+Logout.c(9):     ts_icon.gif" /></a> <br />\n
+Logout.c(9):     Various Breeds, Exotic Varieties <br />\n
+Logout.c(9):     <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=REPTILES"><img src="../image
+Logout.c(9):     s/reptiles_icon.gif" /></a> <br />\n
+Logout.c(9):     Lizards, Turtles, Snakes <br />\n
+Logout.c(9):     <a href="/actions/Catalog.action?viewCategory=&amp;categoryId=BIRDS"><img src="../images/b
+Logout.c(9):     irds_icon.gif" /></a> <br />\n
+Logout.c(9):     Exotic Varieties</div>\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="MainImage">\n
+Logout.c(9):     <div id="MainImageContent">\n
+Logout.c(9):       <map name="estoremap">\n
+Logout.c(9):     \t<area alt="Birds" coords="72,2,280,250"\n
+Logout.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=BIRDS" shape="RECT" />\n
+Logout.c(9):     \t<area alt="Fish" coords="2,180,72,250"\n
+Logout.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=FISH" shape="RECT" />\n
+Logout.c(9):     \t<area alt="Dogs" coords="60,250,130,320"\n
+Logout.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=DOGS" shape="RECT" />\n
+Logout.c(9):     \t<area alt="Reptiles" coords="140,270,210,340"
+Logout.c(9): Resource "https://petstore.octoperf.com/css/jpetstore.css" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/logo-topbar.svg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/cart.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/separator.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/sm_fish.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/sm_dogs.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/sm_reptiles.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/sm_cats.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/sm_birds.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/fish_icon.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/dogs_icon.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/cats_icon.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/reptiles_icon.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): Resource "https://petstore.octoperf.com/images/birds_icon.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): t=4639ms: 855-byte response body for "https://petstore.octoperf.com/actions/Catalog.action" (RelFrameId=1, Internal ID=28)
+Logout.c(9):     \n
+Logout.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=REPTILES" shape="RECT" />\n
+Logout.c(9):     \t<area alt="Cats" coords="225,240,295,310"\n
+Logout.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=CATS" shape="RECT" />\n
+Logout.c(9):     \t<area alt="Birds" coords="280,180,350,250"\n
+Logout.c(9):     \t\thref="Catalog.action?viewCategory=&categoryId=BIRDS" shape="RECT" />\n
+Logout.c(9):       </map>\n
+Logout.c(9):       <img height="355" src="../images/splash.gif" align="middle"\n
+Logout.c(9):     \tusemap="#estoremap" width="350" /></div>\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Separator">&nbsp;</div>\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="CTA">\n
+Logout.c(9):     Elevate you load-testing with <a href="https://octoperf.com">OctoPerf</a>!\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Footer">\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="PoweredBy">\n
+Logout.c(9):     &nbsp;&nbsp;Hosted by <a href="https://octoperf.com" target="_blank">https://octoperf.com<
+Logout.c(9):     /a>&nbsp;|&nbsp;Powered by <a href="https://mybatis.org/" target="_blank">www.mybatis.org<
+Logout.c(9):     /a>\n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     <div id="Banner"></div>\n
+Logout.c(9):     \n
+Logout.c(9):     </div>\n
+Logout.c(9):     \n
+Logout.c(9):     </body>\n
+Logout.c(9):     </html>\n
+Logout.c(9):     \n
+Logout.c(9):     \n
+Logout.c(9): Resource "https://petstore.octoperf.com/images/splash.gif" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Logout.c(9): web_url("Account.action_2") was successful, 4736 body bytes, 518 header bytes  	[MsgId: MMSG-26386]
+Logout.c(18): Notify: Transaction "sign out" ended with a "Pass" status (Duration: 0.4037 Wasted Time: 0.0060).
+Ending action Logout.
+Ending iteration 1.
+Ending Vuser...
+Starting action vuser_end.
+Ending action vuser_end.
+Vuser Terminated.
+Vuser 0 (thread 4340), ended OK."

@@ -1,0 +1,154 @@
+[
+    {
+        "actionName": "homePage",
+        "steps": [
+            {
+                "stepId": "STEP2",
+                "stepName": "Url: petstore.octoperf.com",
+                "infFile": "t2.inf",
+                "time": 1765270929259
+            },
+            {
+                "stepId": "STEP3",
+                "stepName": "Url: Catalog.action",
+                "infFile": "t4.inf",
+                "time": 1765270929997
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "verify title",
+                "rawStartTime": 1765270929182,
+                "rawEndTime": 1765270929213,
+                "thinkTime": 0.0,
+                "wastedTime": 0.0
+            },
+            {
+                "transactionName": "enter the store",
+                "rawStartTime": 1765270929260,
+                "rawEndTime": 1765270930004,
+                "thinkTime": 0.0,
+                "wastedTime": 0.021918058395385743
+            }
+        ]
+    },
+    {
+        "actionName": "buyItem",
+        "steps": [
+            {
+                "stepId": "STEP4",
+                "stepName": "Url: Catalog.action;jsessionid=CFFD3CA7B7F6A08CEFCF64434DD36EDC",
+                "infFile": "t5.inf",
+                "time": 1765270930341
+            },
+            {
+                "stepId": "STEP5",
+                "stepName": "Link: FI-SW-01",
+                "infFile": "t7.inf",
+                "time": 1765270930622
+            },
+            {
+                "stepId": "STEP6",
+                "stepName": "Link: EST-1",
+                "infFile": "t8.inf",
+                "time": 1765270931033
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "select type",
+                "rawStartTime": 1765270930036,
+                "rawEndTime": 1765270930351,
+                "thinkTime": 0.0,
+                "wastedTime": 0.010503292083740235
+            },
+            {
+                "transactionName": "select prod",
+                "rawStartTime": 1765270930383,
+                "rawEndTime": 1765270930635,
+                "thinkTime": 0.0,
+                "wastedTime": 0.008499622344970703
+            },
+            {
+                "transactionName": "select item",
+                "rawStartTime": 1765270930667,
+                "rawEndTime": 1765270931047,
+                "thinkTime": 0.0,
+                "wastedTime": 0.007422685623168945
+            }
+        ]
+    },
+    {
+        "actionName": "addToCart",
+        "steps": [
+            {
+                "stepId": "STEP7",
+                "stepName": "Url: Cart.action",
+                "infFile": "t9.inf",
+                "time": 1765270931333
+            },
+            {
+                "stepId": "STEP8",
+                "stepName": "Link: Proceed to Checkout",
+                "infFile": "t12.inf",
+                "time": 1765270931631
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "add to cart",
+                "rawStartTime": 1765270931080,
+                "rawEndTime": 1765270931346,
+                "thinkTime": 0.0,
+                "wastedTime": 0.006841182708740234
+            },
+            {
+                "transactionName": "checkout",
+                "rawStartTime": 1765270931377,
+                "rawEndTime": 1765270931647,
+                "thinkTime": 0.0,
+                "wastedTime": 0.009231805801391602
+            }
+        ]
+    },
+    {
+        "actionName": "Login",
+        "steps": [
+            {
+                "stepId": "STEP9",
+                "stepName": "Submit Data: Account.action",
+                "infFile": "t13.inf",
+                "time": 1765270932119
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "login",
+                "rawStartTime": 1765270931679,
+                "rawEndTime": 1765270932135,
+                "thinkTime": 0.0,
+                "wastedTime": 0.006186008453369141
+            }
+        ]
+    },
+    {
+        "actionName": "Logout",
+        "steps": [
+            {
+                "stepId": "STEP10",
+                "stepName": "Url: Account.action_2",
+                "infFile": "t14.inf",
+                "time": 1765270932555
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "sign out",
+                "rawStartTime": 1765270932167,
+                "rawEndTime": 1765270932571,
+                "thinkTime": 0.0,
+                "wastedTime": 0.005980014801025391
+            }
+        ]
+    }
+]

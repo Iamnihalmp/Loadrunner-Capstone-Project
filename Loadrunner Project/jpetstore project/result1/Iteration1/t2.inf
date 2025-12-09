@@ -1,0 +1,16 @@
+[t2]
+SnapshotXmlFile=snapshot_2.xml
+ContentType=text/html
+StepName=Url: petstore.octoperf.com
+Total=2
+FileName1=t2.html
+FileName2=t1_1_jpetstore.css
+RequestHeaderFile=t2_RequestHeader.txt
+SaveSnapshotResources=1
+ResponseHeaderFile=t2_ResponseHeader.txt
+RawStepEndTime=1765270929239
+RawStepName=petstore.octoperf.com
+RequestBodyFile=t2_RequestBody.txt
+RawStepStartTime=1765270929229
+URL1=https://petstore.octoperf.com/
+URL2=https://petstore.octoperf.com/css/jpetstore.css

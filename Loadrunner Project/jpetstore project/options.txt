@@ -1,0 +1,9 @@
+-+
+-DCCI
+-D_IDA_XL
+-DWINNT
+-IC:\Users\Administrator\Desktop\Loadrunner files\Loadrunner Project\jpetstore project
+-IC:\Program Files (x86)\Micro Focus\LoadRunner\include
+-ec:\users\administrator\desktop\loadrunner files\loadrunner project\jpetstore project\\logfile.log
+c:\users\administrator\desktop\loadrunner files\loadrunner project\jpetstore project\\combined_jpetstore project.c
+c:\users\administrator\desktop\loadrunner files\loadrunner project\jpetstore project\\pre_cci.c

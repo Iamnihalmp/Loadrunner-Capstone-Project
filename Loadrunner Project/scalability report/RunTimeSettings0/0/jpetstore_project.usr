@@ -1,0 +1,90 @@
+[General]
+Type=Multi
+DefaultCfg=default.cfg
+ParameterFile=
+GlobalParameterFile=
+NewFunctionHeader=1
+RunType=cci
+ActionLogicExt=action_logic
+LastActiveAction=Action
+MajorVersion=2023
+MinorVersion=0
+ActiveTypes=QTWeb
+GenerateTypes=QTWeb
+AdditionalTypes=QTWeb
+DevelopTool=Vugen
+LastModifyVer=2023.0.0.0
+DFERebrandFlag=Done
+ParamLeftBrace={
+ParamRightBrace=}
+ScriptLanguage=C
+LastCodeGenerationVer=2023.0.0.0
+DisableRegenerate=0
+Encoding=ANSI
+Description=
+ScriptLocale=en-IN
+[Actions]
+vuser_init=vuser_init.c
+homePage=homePage.c
+buyItem=buyItem.c
+addToCart=addToCart.c
+Login=Login.c
+Logout=Logout.c
+vuser_end=vuser_end.c
+[RunLogicFiles]
+Default Profile=default.usp
+[VuserProfiles]
+Profiles=Default Profile
+[CfgFiles]
+Default Profile=default.cfg
+[ExtraFiles]
+globals.h=
+[Modified Actions]
+vuser_init=1
+homePage=1
+buyItem=1
+addToCart=1
+Login=1
+Logout=1
+vuser_end=0
+[Recorded Actions]
+vuser_init=1
+homePage=1
+buyItem=1
+addToCart=1
+Login=1
+Logout=1
+vuser_end=0
+[Replayed Actions]
+vuser_init=1
+homePage=1
+buyItem=1
+addToCart=1
+Login=1
+Logout=1
+vuser_end=1
+[Interpreters]
+vuser_init=cci
+homePage=cci
+buyItem=cci
+addToCart=cci
+Login=cci
+Logout=cci
+vuser_end=cci
+[TransactionsOrder]
+Order="verify title__*delimiter*__enter the store__*delimiter*__select type__*delimiter*__select prod__*delimiter*__select item__*delimiter*__add to cart__*delimiter*__checkout__*delimiter*__login__*delimiter*__sign out"
+[StateManagement]
+LastReplayStatus=1
+[ActiveReplay]
+LastReplayedRunName=result1
+ActiveRunName=result1
+[Transactions]
+"verify title"=
+"enter the store"=
+"select type"=
+"select prod"=
+"select item"=
+"add to cart"=
+checkout=
+login=
+"sign out"=

@@ -1,0 +1,9 @@
+HTTP/2.0 200
+Status: 200
+date: Tue, 09 Dec 2025 09:02:10 GMT
+content-type: text/html;charset=UTF-8
+content-length: 5352
+set-cookie: JSESSIONID=15876293A007DA491952CF25EA61D2A8; Path=/; HttpOnly
+content-language: en-US
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+
